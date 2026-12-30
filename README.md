@@ -45,6 +45,10 @@ You do not need to be an expert, and testing helps as much as code. We are looki
 
 Open an [issue](https://github.com/ge9x0/fosswings-747-400/issues) and say what you would like to do. Please share only work that is yours or that you have permission to share.
 
+## Contact
+- Discord: **aviosim**
+- GitHub: open an [issue](https://github.com/ge9x0/fosswings-747-400/issues)
+
 ## What is in this repository
 `project/` holds the aircraft files: flight model, engines, systems, cameras, cockpit behaviours, panels, FMC additions and tablet.
 
@@ -54,6 +58,6 @@ The complete aircraft, with models, textures and sounds, is on the [Releases pag
 CC BY-NC-SA 4.0, non-commercial. All credits are in [LICENSE-CREDITS.txt](LICENSE-CREDITS.txt). The avionics are the simulator's own Working Title 747-8 instruments, used by reference. None of their files are included.
 
 ## If you are an author
-If you made any part of this work and want it removed, open an issue. We will remove your part, or delete the whole repository.
+If you made any part of this work and want it removed, open an issue or write to **aviosim** on Discord. We will remove your part, or delete the whole repository.
 
 This project is not affiliated with Boeing, Microsoft, Asobo, Working Title or any airline.
