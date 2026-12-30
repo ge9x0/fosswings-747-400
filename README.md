@@ -9,7 +9,7 @@ A free Boeing 747-400 for MSFS 2024, in passenger and freighter versions, with a
 ## Download
 Get the aircraft from the [Releases page](https://github.com/ge9x0/fosswings-747-400/releases/latest).
 
-1. Download `fosswings-747-400-v0.1.0.zip`.
+1. Download `fosswings-747-400-v0.1.1.zip`.
 2. Extract the folder `fosswings-aircraft-b744` into your MSFS 2024 `Community` folder.
 3. Restart the simulator and look for **Boeing 747-400**, by FOSS Wings.
 
