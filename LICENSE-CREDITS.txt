@@ -21,7 +21,7 @@ Sound pack: the project owner reports that its author gave permission in public 
 Exterior model ("new_model"): distributed inside "747-400 Ultimate Modification V2.01" without an author name. The project
   owner reports (2026-12-30) that the author handed them the model in person, with permission; there is no online source.
   Author name: to be added.
-Passenger cabin: FOSS Wings, original geometry and textures (skripte/kabina_pax.py). The original cabin objects are no longer used.
+Passenger cabin: FOSS Wings, original geometry and textures (scripts/passenger_cabin.py). The original cabin objects are no longer used.
 
 Liveries: from "747-400 Ultimate Modification" (KLM PH-BFR, Qantas VH-OEH, United N127UA,
 United "Battleship Grey" N121UA by its original author). Airline names and logos belong to
@@ -32,6 +32,3 @@ Performance data: CF6-80C2B1F N1 limits come from the thrust-management script o
 "747-400 Ultimate Modification" (CC BY-NC-SA 4.0), whose comments give the Boeing FCOM as
 their source. VREF follows Boeing's published 153 kt at 630,000 lb. Takeoff speeds and the
 engine thrust model are our own estimates. Not for real flight.
-
-Takedown: if you are an author of any part of this work and want it removed, open an issue in this repository.
-We will remove your part, or the whole repository, without discussion.

@@ -1,0 +1,36 @@
+
+.b748-square.CDU {
+  background: #000;
+  border-radius: 6%;
+  overflow: hidden;
+  /* Ultimate V2.01, TXT.fms.38_2.green-4.png */
+  --boeing-colors-white: #96ff96;
+  color: var(--boeing-colors-white);
+}
+#fmc-container {
+  width: 864px;
+  margin: 22px auto 0;
+}
+#fmc-container .fmc-row {
+  display: flex;
+  width: 864px;
+  height: 54px !important;
+  line-height: 54px !important;
+}
+#fmc-container .fmc-row > span:first-child { display: none !important; }
+#fmc-container .fmc-letter {
+  flex: 0 0 36px;
+  height: 54px !important;
+  line-height: 54px !important;
+  padding: 0;
+  paint-order: fill stroke;
+  -webkit-text-stroke: .021em black;
+  transform: scaleX(1.09);
+}
+#fmc-container .d-text > .fmc-letter,
+#fmc-container .fmc-letter.d-text { font-size: 55px; }
+#fmc-container .s-text > .fmc-letter,
+#fmc-container .fmc-row > .fmc-letter.s-text { font-size: 40px; }
+#fmc-container .white { color: var(--boeing-colors-white); }
+#fmc-container .disabled { color: #497d49; }
+#fmc-container .blackwhite { background-color: var(--boeing-colors-white); }

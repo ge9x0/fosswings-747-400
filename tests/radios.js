@@ -1,0 +1,21 @@
+// Audio and radio panel tests.
+const { b744Com } = require(require("os").homedir() + "/Projects/fosswings-747-400/project/PackageSources/html_ui/Pages/VCockpit/Instruments/FossWings/B744/LCD/B744_COM.js");
+let bad = 0; const ok = (n, c, x) => { console.log((c ? "OK    " : "FAIL ") + n + (c ? "" : " " + JSON.stringify(x))); if (!c) bad++; };
+const P = x => ({ x, n: 0, k: 0, a: Array(10).fill(0), v: Array(10).fill(.7), sp: 0, spv: .7 }), R = sel => ({ sel, off: 0, b: 0, sens: .5 });
+const N = () => ({ pwr: true, obs: 0, call: Array(10).fill(0), p: { L: P(0), C: P(1), R: P(2) }, r: { L: R(1), C: R(3), R: R(2) }, hs: [50, 50] });
+const W = {}, go = (s, m, sec) => { const o = []; let sen; for (let t = 0; t < sec - 1e-9; t += .1) { const g = b744Com(s, m, .1); sen = g.sen; for (const [k, , v] of g.out) { o.push([k, v]); W[k] = v; let q; if ((q = /^L:B744_CALL_(\d)/.exec(k))) s.call[q[1]] = v; if ((q = /^L:B744_PTT_(.)/.exec(k))) s.p[q[1]].k = v; if ((q = /^L:B744_RTP_(.)_OFF/.exec(k))) s.r[q[1]].off = v; } } return { o, sen }; };
+let s = N(), m = {}, g = go(s, m, 1); ok("quiet: no tone, no chime", W["L:B744_TON"] === 0 && W["L:B744_HFV"] === 0 && !g.o.some(x => x[0] === "L:B744_GONG"), W);
+s.call[4] = 1; g = go(s, m, 2); ok("cabin call: one chime, light stays", g.o.filter(x => x[0] === "L:B744_GONG").length === 1 && s.call[4] === 1, g.o);
+s.p.L.x = 4; go(s, m, .5); ok("selecting CAB resets it and connects", s.call[4] === 0 && W["L:B744_CAB_ST"] === 3 && W["L:B744_TON"] === 0, W);
+s.p.L.x = 0; go(s, m, .3); ok("another transmitter closes it", W["L:B744_CAB_ST"] === 0);
+s.p.L.x = 4; s.p.L.n = 1; go(s, m, .5); ok("CAB once: dial tone", W["L:B744_TON"] === 1 && W["L:B744_TONV"] === 42, W);
+s.p.L.n = 2; go(s, m, .5); ok("CAB twice: rings", W["L:B744_CAB_ST"] === 2 && W["L:B744_TON"] === 2, W); go(s, m, 2.5); ok("  pushim mes zileve", W["L:B744_TON"] === 0); go(s, m, 7); ok("  answered", W["L:B744_CAB_ST"] === 3);
+s.p.L.n = 3; go(s, m, 3); s.p.L.x = 3; s.call[3] = 0; go(s, m, .2); s.call[3] = 1; go(s, m, 1); ok("FLT with MIC lit: CALL stays", s.call[3] === 1); s.p.L.k = 1; go(s, m, .3); ok("  PTT resets it, transmits on FLT", s.call[3] === 0 && W["L:B744_TX"] === 3, W); go(s, m, 2); ok("  PTT springs back", s.p.L.k === 0 && W["L:B744_TX"] === -1, W);
+s.p.L.x = 5; s.p.L.k = 1; go(s, m, .3); ok("PA IN USE", W["L:B744_PA_USE"] === 1); go(s, m, 2);
+s.p.L.k = -1; go(s, m, .3); ok("INT transmeton te FLT edhe me PA", W["L:B744_TX"] === 3 && W["L:B744_PA_USE"] === 0); go(s, m, 2);
+s.p.L.a[6] = 1; go(s, m, .3); const h = W["L:B744_HFV"]; s.p.L.sp = 1; go(s, m, .3); ok("HF is heard; speaker makes it louder", h === 21 && W["L:B744_HFV"] > h, [h, W["L:B744_HFV"]]);
+s.obs = -1; g = go(s, m, .3); ok("OBS AUDIO CAPT: paneli L hiqet, transmeton VHF C", W["L:B744_HFV"] === 0 && g.o.some(x => x[0] === "K:PILOT_TRANSMITTER_SET" && x[1] === 2), g.o); s.obs = 0; g = go(s, m, .3); ok("  kthimi te NORM me PA: s'ndryshon COM", !g.o.some(x => /TRANSMITTER_SET/.test(x[0])), g.o);
+s.r.L.b = 1; go(s, m, 1); s.r.L.b = 0; go(s, m, .3); ok("RTP OFF 1 s: stays on", !s.r.L.off); s.r.L.b = 1; go(s, m, 2.5); s.r.L.b = 0; go(s, m, .2); ok("RTP OFF 2 s: fiket", s.r.L.off === 1); s.r.L.b = 1; go(s, m, 3); ok("  push turns it on and not off again", s.r.L.off === 0); s.r.L.b = 0;
+s.r.L.sens = .8; g = go(s, m, .3); ok("HF SENS me VHF: s'tregon", !("L" in g.sen)); s.r.L.sel = 4; s.r.L.sens = .6; g = go(s, m, .3); ok("HF SENS me HF L: SEN 60", g.sen.L === 60 && W["L:B744_HF_SENS_1"] === 60, g); g = go(s, m, 2.2); ok("  frequency returns 2 s later", !("L" in g.sen));
+s.pwr = false; s.p.L.x = 4; go(s, m, .3); ok("no power: silent", W["L:B744_TON"] === 0 && W["L:B744_HFV"] === 0 && W["L:B744_CAB_ST"] === 0);
+console.log(bad ? "FAILED " + bad : "KALUAN"); process.exitCode = bad ? 1 : 0;

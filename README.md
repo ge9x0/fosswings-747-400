@@ -1,23 +1,62 @@
-# FOSS Wings Boeing 747-400 (Microsoft Flight Simulator 2024)
+# FOSS Wings Boeing 747-400 for Microsoft Flight Simulator 2024
 
-A free 747-400 for MSFS 2024: passenger and freighter versions, a full cockpit, an EFB tablet, animated doors, GSX profiles and a modelled passenger cabin.
+A free Boeing 747-400 for MSFS 2024, in passenger and freighter versions, with a working cockpit, an EFB tablet, animated doors, GSX profiles and a full passenger cabin.
 
-**Status: work in progress.** Many systems have only been tested by script, not yet in the simulator.
+**Status: work in progress, and we are looking for contributors.** See [Help wanted](#help-wanted).
 
-![Economy cabin](dokumente/kabina/1_ekonomike.png)
+![Economy cabin](docs/cabin/1_economy.png)
+
+## Download
+Get the aircraft from the [Releases page](https://github.com/ge9x0/fosswings-747-400/releases/latest).
+
+1. Download `fosswings-747-400-v0.1.0.zip`.
+2. Extract the folder `fosswings-aircraft-b744` into your MSFS 2024 `Community` folder.
+3. Restart the simulator and look for **Boeing 747-400**, by FOSS Wings.
+
+You need about 4 GB of free disk space. The avionics use the Working Title 747-8 instruments, so the simulator's own 747-8 must be installed.
+
+## Features
+- 747-400 passenger version in KLM, Qantas and two United liveries, and the 747-400F in Cargolux, UPS, Nippon Cargo and JAL Cargo liveries, with nose and side cargo doors
+- CF6-80C2B1F engine data and N1 limits, with our own flight model
+- PFD, ND, EICAS and FMC adapted to the -400, with VNAV, LNAV, engine-out and RTA functions
+- Electrical, hydraulic, fuel, bleed air, pressurisation, fire and ignition logic behind the cockpit switches
+- Working audio and radio panels, transponder, clocks and standby flight display
+- EFB tablet: SimBrief import, performance, loading, ground services, doors, checklists, map, failures, and eight aircraft states from cold and dark to ready for takeoff
+- Passenger cabin with 378 seats, 4096 px textures and baked lighting
+- GSX profiles for both versions
+
+## Known limits
+- Many systems have been tested by script but not yet confirmed in the simulator. Please report what you find.
+- Takeoff speeds and the engine thrust model are our own estimates, not Boeing data.
+- Not for real flight.
+
+## Help wanted
+You do not need to be an expert, and testing helps as much as code. We are looking for:
+
+| Area | What is needed |
+| --- | --- |
+| Testing | Fly it, then report what works and what does not, with screenshots |
+| 747 knowledge | Pilots and engineers to check systems, FMC behaviour and procedures |
+| Flight model | Pitch, thrust, fuel burn, flare and ground handling |
+| 3D and textures | Cockpit and exterior detail, cabin, levels of detail, performance |
+| Sound | Original recordings and a Wwise sound package |
+| JavaScript | EICAS pages, FMC pages, tablet |
+| Liveries | New airlines for both versions |
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), or open an [issue](https://github.com/ge9x0/fosswings-747-400/issues) and say what you would like to do.
 
 ## What is in this repository
-- `skripte/`: generators that build the models, configuration files and cockpit behaviours
-- `projekti/`: package project, configuration files, panels, FMC additions and tablet
-- `prova/`: offline tests and in-sim test scripts
-- `dokumente/`: pictures
+- `scripts/`: Python generators that build the models, configuration files and cockpit behaviours
+- `project/`: package project, configuration files, panels, FMC additions and tablet
+- `tests/`: offline tests, and `tests/in_sim/` for scripts that run in the simulator
+- `docs/`: pictures
 
-Models, textures and sounds are **not** included, so the aircraft cannot be built from this repository alone.
+Models, textures and sounds are too large for the repository. Contributors can get them as `fosswings-747-400-source-assets.zip` in each release; extract it over the repository folder.
 
-## Licence
-CC BY-NC-SA 4.0, non-commercial. Credits are in `LICENSE-CREDITS.txt`. The avionics are the simulator's own Working Title 747-8 instruments, used by reference; none of their files are included here.
+## Licence and credits
+CC BY-NC-SA 4.0, non-commercial. All credits are in [LICENSE-CREDITS.txt](LICENSE-CREDITS.txt), and changes are in [CHANGELOG.md](CHANGELOG.md). The avionics are the simulator's own Working Title 747-8 instruments, used by reference. None of their files are included.
 
 ## If you are an author
 If you made any part of this work and want it removed, open an issue. We will remove your part, or delete the whole repository.
 
-Not for real flight.
+This project is not affiliated with Boeing, Microsoft, Asobo, Working Title or any airline.
