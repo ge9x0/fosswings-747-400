@@ -4,7 +4,7 @@ A free Boeing 747-400 for MSFS 2024, in passenger and freighter versions, with a
 
 **Status: work in progress, and we are looking for contributors.** See [Help wanted](#help-wanted).
 
-![Economy cabin](docs/cabin/1_economy.png)
+![Cargolux 747-400F with nose and side cargo doors open](docs/sim/cargo_doors.jpg)
 
 ## Download
 Get the aircraft from the [Releases page](https://github.com/ge9x0/fosswings-747-400/releases/latest).
@@ -24,6 +24,16 @@ You need about 4 GB of free disk space. The avionics use the Working Title 747-8
 - EFB tablet: SimBrief import, performance, loading, ground services, doors, checklists, map, failures, and eight aircraft states from cold and dark to ready for takeoff
 - Passenger cabin with 378 seats, 4096 px textures and baked lighting
 - GSX profiles for both versions
+
+## Pictures
+Taken in Microsoft Flight Simulator 2024, except the cabin picture, which is a render.
+
+| | |
+| --- | --- |
+| ![Cockpit at night](docs/sim/cockpit.jpg) | ![Overhead panel](docs/sim/overhead.jpg) |
+| ![Cargolux 747-400F, front](docs/sim/cargolux_front.jpg) | ![Cargolux 747-400F, rear](docs/sim/cargolux_rear.jpg) |
+
+![Economy cabin](docs/cabin/1_economy.png)
 
 ## Known limits
 - Many systems have been tested by script but not yet confirmed in the simulator. Please report what you find.
