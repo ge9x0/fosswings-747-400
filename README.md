@@ -43,18 +43,15 @@ You do not need to be an expert, and testing helps as much as code. We are looki
 | JavaScript | EICAS pages, FMC pages, tablet |
 | Liveries | New airlines for both versions |
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md), or open an [issue](https://github.com/ge9x0/fosswings-747-400/issues) and say what you would like to do.
+Open an [issue](https://github.com/ge9x0/fosswings-747-400/issues) and say what you would like to do. Please share only work that is yours or that you have permission to share.
 
 ## What is in this repository
-- `scripts/`: Python generators that build the models, configuration files and cockpit behaviours
-- `project/`: package project, configuration files, panels, FMC additions and tablet
-- `tests/`: offline tests, and `tests/in_sim/` for scripts that run in the simulator
-- `docs/`: pictures
+`project/` holds the aircraft files: flight model, engines, systems, cameras, cockpit behaviours, panels, FMC additions and tablet.
 
-Models, textures and sounds are too large for the repository. Contributors can get them as `fosswings-747-400-source-assets.zip` in each release; extract it over the repository folder.
+The complete aircraft, with models, textures and sounds, is on the [Releases page](https://github.com/ge9x0/fosswings-747-400/releases/latest). Contributors can also download `fosswings-747-400-source-assets.zip` there and extract it over the repository folder.
 
 ## Licence and credits
-CC BY-NC-SA 4.0, non-commercial. All credits are in [LICENSE-CREDITS.txt](LICENSE-CREDITS.txt), and changes are in [CHANGELOG.md](CHANGELOG.md). The avionics are the simulator's own Working Title 747-8 instruments, used by reference. None of their files are included.
+CC BY-NC-SA 4.0, non-commercial. All credits are in [LICENSE-CREDITS.txt](LICENSE-CREDITS.txt). The avionics are the simulator's own Working Title 747-8 instruments, used by reference. None of their files are included.
 
 ## If you are an author
 If you made any part of this work and want it removed, open an issue. We will remove your part, or delete the whole repository.

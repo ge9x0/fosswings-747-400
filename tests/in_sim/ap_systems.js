@@ -1,2 +1,0 @@
-// FOSS Wings 747-400: ap_sistemet
-(function(){var g=function(n,u){try{return Math.round(SimVar.GetSimVarValue(n,u)*100)/100}catch(e){return "?"}};return ["alt "+g("PLANE ALTITUDE","feet"),"pause "+g("SIM DISABLED","bool"),"flaps "+g("FLAPS HANDLE INDEX","number"),"gear "+g("GEAR HANDLE POSITION","bool")+" total "+g("GEAR TOTAL PCT EXTENDED","percent"),"gen "+[1,2,3,4].map(function(i){return g("GENERAL ENG GENERATOR ACTIVE:"+i,"bool")}),"hyd "+[1,2,3,4].map(function(i){return g("HYDRAULIC PRESSURE:"+i,"psi")}),"fuel "+g("FUEL TOTAL QUANTITY WEIGHT","pounds")].join(" | ")})()
