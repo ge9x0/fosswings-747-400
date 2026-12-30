@@ -1,0 +1,7 @@
+<Project Version="2" Name="B744" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+	<OutputDirectory>.</OutputDirectory>
+	<TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+	<Packages>
+		<Package>PackageDefinitions\fosswings-aircraft-b744.xml</Package>
+	</Packages>
+</Project>

@@ -1,0 +1,3 @@
+#Mainframe{position:absolute;left:0;top:0;width:1024px;height:256px;background:#000;overflow:hidden;font-family:"Roboto Mono","RobotoMono-Bold",monospace;font-weight:bold}
+#Mainframe div{position:absolute;overflow:hidden;text-align:center;white-space:pre;color:#ffb13d}
+#Mainframe .ora{color:#e8efe6}

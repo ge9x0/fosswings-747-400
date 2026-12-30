@@ -1,0 +1,37 @@
+FOSS Wings Boeing 747-400 for Microsoft Flight Simulator 2024
+License: CC BY-NC-SA 4.0  https://creativecommons.org/licenses/by-nc-sa/4.0/
+Non-commercial. Share alike. This is a modified work.
+
+Based on the X-Plane 12 aircraft "Sparky 744" (mSparks and contributors) and
+"747-400 Ultimate Modification". Authors named in the original files: Mohammad Gazzawi,
+Sergio Santagada, Javier Rollon, Jim Gregory, Michael M., YesAviation, PresentMonk,
+Dyno, Lee_Hyeon_Seo, remenkemi, Jochen Heiden / Combined Fleet and others.
+Sounds: Boeing 747-400 FMOD Soundpack by Matt726, converted to WAV.
+
+Changes: geometry converted to glTF, animations and cockpit behaviours rewritten,
+textures converted to PBR, new flight model, engines, systems, cameras, panel and
+radio/clock displays for MSFS 2024.
+
+The avionics are the simulator's own Working Title 747-8 instruments, used by
+reference. No Working Title or Asobo files are included.
+
+Sound pack: the project owner reports that its author gave permission in public posts (link to be added).
+  Found so far: the pack's README says it is included in the mSparks 747 mod; the Sparky744 project is CC BY-NC-SA 4.0 (LICENSE file)
+  and public at https://github.com/Matt726-S/747-400 . No explicit licence for use in other simulators was found.
+Exterior model ("new_model"): distributed inside "747-400 Ultimate Modification V2.01" without an author name. The project
+  owner reports (2026-12-30) that the author handed them the model in person, with permission; there is no online source.
+  Author name: to be added.
+Passenger cabin: FOSS Wings, original geometry and textures (skripte/kabina_pax.py). The original cabin objects are no longer used.
+
+Liveries: from "747-400 Ultimate Modification" (KLM PH-BFR, Qantas VH-OEH, United N127UA,
+United "Battleship Grey" N121UA by its original author). Airline names and logos belong to
+their owners. Tablet application: FOSS Wings, original work. SimBrief is contacted only when
+the user presses the import button.
+
+Performance data: CF6-80C2B1F N1 limits come from the thrust-management script of
+"747-400 Ultimate Modification" (CC BY-NC-SA 4.0), whose comments give the Boeing FCOM as
+their source. VREF follows Boeing's published 153 kt at 630,000 lb. Takeoff speeds and the
+engine thrust model are our own estimates. Not for real flight.
+
+Takedown: if you are an author of any part of this work and want it removed, open an issue in this repository.
+We will remove your part, or the whole repository, without discussion.

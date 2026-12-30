@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlaneHTMLConfig>
+	<Instrument>
+		<Name>WTB748_PFD_1</Name>
+		<Electric><Simvar name="CIRCUIT ON:81" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_PFD_2</Name>
+		<Electric><Simvar name="CIRCUIT ON:82" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_MFD_1</Name>
+		<Electric><Simvar name="CIRCUIT ON:83" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_MFD_2</Name>
+		<Electric><Simvar name="CIRCUIT ON:84" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_MFD_3</Name>
+		<Electric><Simvar name="CIRCUIT ON:85" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_MFD_4</Name>
+		<Electric><Simvar name="CIRCUIT ON:86" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_CDU_1</Name>
+		<Electric><Simvar name="CIRCUIT ON:87" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_CDU_2</Name>
+		<Electric><Simvar name="CIRCUIT ON:88" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>WTB748_CDU_3</Name>
+		<Electric><Simvar name="CIRCUIT ON:89" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>B747_8_SAI</Name>
+		<Electric><Simvar name="CIRCUIT ON:90" unit="Bool"/></Electric>
+	</Instrument>
+	<Instrument>
+		<Name>B744_LCD</Name>
+		<Electric><Simvar name="CIRCUIT ON:91" unit="Bool"/></Electric>
+	</Instrument>
+</PlaneHTMLConfig>

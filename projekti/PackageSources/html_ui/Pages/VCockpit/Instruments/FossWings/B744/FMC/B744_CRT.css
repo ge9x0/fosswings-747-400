@@ -1,0 +1,113 @@
+/* PFD dhe ND me ngjyrat e ekraneve CRT të 747-400 (matur nga figura e manualit), mbi stilin e simulatorit. */
+html {
+  --boeing-colors-darker-gray: #444259;
+  --boeing-colors-white: #f4f2fa;
+  --boeing-colors-cyan: #42bcf8;
+  --boeing-colors-red: #f03028;
+  --boeing-colors-amber: #ffc81e;
+  --boeing-colors-green: #3ed43a;
+  --boeing-colors-magenta: #dc50dc;
+}
+
+wtb748-pfd,
+wtb748-mfd {
+  -webkit-text-stroke: .02em black;
+}
+
+/* FMA pa sfond, vetëm dy vijat ndarëse */
+.fma-background,
+.pfd-fma-box .fma-background,
+.pfd-display-container .pfd-fma-box {
+  background-color: transparent !important;
+  fill: transparent !important;
+}
+
+.fma-splitter {
+  stroke-width: 2.5px;
+}
+
+.fma-splitter .shadow {
+  stroke: none;
+}
+
+.pfd-horizon-line {
+  height: 3px;
+}
+
+/* kutia e rrezes, ora dhe kronometri në ND janë të -8: figura e -400 nuk i ka */
+.map-range-container,
+.b748-nd-clock-container,
+.b748-nd-utc-time-digital-display {
+  display: none !important;
+}
+
+/* AOM f.196. Ruajmë koordinatat e instrumentit dhe bordurën e zezë në të katër anët. */
+wtb748-pfd, wtb748-mfd {
+  background: black;
+  -webkit-text-stroke: 0;
+  font-weight: normal;
+}
+.b748-square.PFD, .b748-square.MFD {
+  background: black;
+  overflow: hidden;
+  border-radius: 9%;
+  transform-origin: center;
+  transform: scale(.87);
+  --nav-display-path-stroke-width: 2px;
+  --nav-display-path-stroke-width-outline: 3px;
+}
+.b748-square.PFD { transform: scale(.84); }
+.pfd-display-container .gs-mach-readout { border-color: transparent; }
+.pfd-sel-hdg-trk .mode { display: none; }
+.pfd-sel-hdg-trk .value { font-size: 24px; }
+.airspeed-readout { font-size: 34px; }
+.alt-ten-thousands-scroller, .alt-thousands-scroller { font-size: 34px; }
+.alt-hundreds-scroller, .alt-digit-scroller.alt-tens-scroller { font-size: 25px; }
+.airspeed-tape-tick, .airspeed-tape-tick.airspeed-tape-tick-major,
+.altimeter-tape-tick:not(.altimeter-tape-tick-500), .pfd-horizon-line { height: 2px; }
+.pfd-pitch-ladder-line { stroke-width: 2px; }
+.pfd-pitch-ladder-line.shadow { stroke-width: 2.5px; }
+.airspeed-readout-box-border, .fma-splitter { stroke-width: 2px; }
+
+.pfd-radio-altimeter-container { top: 4%; justify-content: center; }
+.black-box.radio-alt:not(.radio-alt-failed) {
+  position: relative;
+  box-sizing: border-box;
+  width: 92px;
+  height: 92px;
+  line-height: 92px;
+  border: none;
+  font-size: 36px;
+}
+.b744-ra-scale { position: absolute; top: 0; left: 0; fill: none; stroke: currentColor; stroke-width: 2.5px; }
+.radio-alt-failed .b744-ra-scale { display: none; }
+
+.navigation-display .ground-air-wind-container {
+  color: var(--boeing-colors-white);
+  font-size: 26px;
+  left: 33px;
+  top: 12px;
+}
+.navigation-display .hsi-wind-container { width: 100px; height: 25px; white-space: nowrap; }
+.navigation-display .hsi-wind-arrow { top: 25px; width: 18px; }
+.pfd-display-container .gs-mach-readout { height: 40px; line-height: 36px; }
+.gs-mach-readout-value { vertical-align: bottom; }
+.navigation-display .nd-information-container > .nd-information-lower-section { height: calc(100% - 18px); }
+.navigation-display .vor-display > .data-block-left { left: 18px; }
+.navigation-display .vor-display > .data-block-right { right: 18px; }
+.navigation-display .active-waypoint-data-block-container { right: 24px; }
+
+/* Lë hapësirë për rrethin RA dhe ruan paralajmërimin e minimumit. */
+.minimums-indicator.radio-minimums {
+  right: 44%;
+  top: 8%;
+  --minimums-font-size-large: 26px;
+  --minimums-font-size-medium: 20px;
+}
+.b748-square.PFD, .b748-square.MFD { background-color: #000; }
+
+/* AOM f.196: njësia M ka ngjyrën e shifrës; RNP/ANP nuk janë në ND, ku mbulonin GPS IRS(3) (mbeten te PROGRESS 4). */
+.metric-altitude-value-container .unit { color: var(--boeing-colors-white); }
+.alt-preselect-box.metric .alt-preselect-unit { color: var(--boeing-colors-magenta); }
+.navigation-display .nd-lateral-rnp-anp-container,
+.navigation-display .nd-vertical-rnp-anp-container { display: none !important; }

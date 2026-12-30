@@ -1,0 +1,2047 @@
+{
+"laminar/B747/fltInst/capt/clock_chrono_switch": [
+"laminar/B747/fltInst/capt/clock_chr_sw_pos",
+"laminar/B747/fltInst/capt/clock_et_chr_display"
+],
+"laminar/B747/fltInst/capt/clock_date_switch": [
+"laminar/B747/fltInst/capt/clock_date_sw_pos",
+"laminar/B747/fltInst/capt/clock_utc_display",
+"laminar/B747/fltInst/capt/clock_date_display_mode"
+],
+"laminar/B747/fltInst/capt/clock_et_sel_up": [
+"laminar/B747/fltInst/capt/clock_et_sel_pos"
+],
+"laminar/B747/fltInst/capt/clock_et_sel_down": [
+"laminar/B747/fltInst/capt/clock_et_sel_pos"
+],
+"laminar/B747/fltInst/capt/clock_set_sel_up": [
+"laminar/B747/fltInst/capt/clock_set_sel_pos"
+],
+"laminar/B747/fltInst/capt/clock_set_sel_down": [
+"laminar/B747/fltInst/capt/clock_set_sel_pos"
+],
+"laminar/B747/fltInst/fo/clock_chrono_switch": [
+"laminar/B747/fltInst/fo/clock_chr_sw_pos",
+"laminar/B747/fltInst/fo/clock_et_chr_display"
+],
+"laminar/B747/fltInst/fo/clock_date_switch": [
+"laminar/B747/fltInst/fo/clock_date_sw_pos",
+"laminar/B747/fltInst/fo/clock_utc_display",
+"laminar/B747/fltInst/fo/clock_date_display_mode"
+],
+"laminar/B747/fltInst/fo/clock_et_sel_up": [
+"laminar/B747/fltInst/fo/clock_et_sel_pos"
+],
+"laminar/B747/fltInst/fo/clock_et_sel_down": [
+"laminar/B747/fltInst/fo/clock_et_sel_pos"
+],
+"laminar/B747/fltInst/fo/clock_set_sel_up": [
+"laminar/B747/fltInst/fo/clock_set_sel_pos"
+],
+"laminar/B747/fltInst/fo/clock_set_sel_down": [
+"laminar/B747/fltInst/fo/clock_set_sel_pos"
+],
+"laminar/B747/flt_inst/flt_dir_src/capt/sel_dial_up": [
+"laminar/B747/flt_inst/flt_dir_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/flt_dir_src/capt/sel_dial_dn": [
+"laminar/B747/flt_inst/flt_dir_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/nav_src/capt/sel_dial_up": [
+"laminar/B747/flt_inst/nav_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/nav_src/capt/sel_dial_dn": [
+"laminar/B747/flt_inst/nav_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/capt/sel_dial_up": [
+"laminar/B747/flt_inst/eiu_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/capt/sel_dial_dn": [
+"laminar/B747/flt_inst/eiu_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/irs_src/capt/sel_dial_up": [
+"laminar/B747/flt_inst/irs_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/irs_src/capt/sel_dial_dn": [
+"laminar/B747/flt_inst/irs_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/air_data_src/capt/sel_dial_up": [
+"laminar/B747/flt_inst/air_data_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/air_data_src/capt/sel_dial_dn": [
+"laminar/B747/flt_inst/air_data_src/capt/sel_dial_pos"
+],
+"laminar/B747/flt_inst/flt_dir_src/fo/sel_dial_up": [
+"laminar/B747/flt_inst/flt_dir_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/flt_dir_src/fo/sel_dial_dn": [
+"laminar/B747/flt_inst/flt_dir_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/nav_src/fo/sel_dial_up": [
+"laminar/B747/flt_inst/nav_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/nav_src/fo/sel_dial_dn": [
+"laminar/B747/flt_inst/nav_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/fo/sel_dial_up": [
+"laminar/B747/flt_inst/eiu_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/fo/sel_dial_dn": [
+"laminar/B747/flt_inst/eiu_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/irs_src/fo/sel_dial_up": [
+"laminar/B747/flt_inst/irs_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/irs_src/fo/sel_dial_dn": [
+"laminar/B747/flt_inst/irs_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/air_data_src/fo/sel_dial_up": [
+"laminar/B747/flt_inst/air_data_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/air_data_src/fo/sel_dial_dn": [
+"laminar/B747/flt_inst/air_data_src/fo/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/ctr_pnl/sel_dial_up": [
+"laminar/B747/flt_inst/eiu_src/ctr_pnl/sel_dial_pos"
+],
+"laminar/B747/flt_inst/eiu_src/ctr_pnl/sel_dial_dn": [
+"laminar/B747/flt_inst/eiu_src/ctr_pnl/sel_dial_pos"
+],
+"laminar/B747/flt_inst/fmc_master_src/ctr_pnl/sel_dial": [
+"laminar/B747/flt_inst/fmc_master_src/ctr_pnl/sel_dial_pos",
+"sim/cockpit2/autopilot/autopilot_source"
+],
+"laminar/B747/flt_inst/capt_inbd_display/sel_dial_up": [
+"laminar/B747/flt_inst/capt_inbd_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/capt_inbd_display/sel_dial_dn": [
+"laminar/B747/flt_inst/capt_inbd_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/capt_lwr_display/sel_dial_up": [
+"laminar/B747/flt_inst/capt_lwr_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/capt_lwr_display/sel_dial_dn": [
+"laminar/B747/flt_inst/capt_lwr_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/fo_inbd_display/sel_dial_up": [
+"laminar/B747/flt_inst/fo_inbd_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/fo_inbd_display/sel_dial_dn": [
+"laminar/B747/flt_inst/fo_inbd_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/fo_lwr_display/sel_dial_up": [
+"laminar/B747/flt_inst/fo_lwr_display/sel_dial_pos"
+],
+"laminar/B747/flt_inst/fo_lwr_display/sel_dial_dn": [
+"laminar/B747/flt_inst/fo_lwr_display/sel_dial_pos"
+],
+"laminar/B747/efis/min_ref_alt/capt/sel_dial_up": [
+"laminar/B747/efis/min_ref_alt/capt/sel_dial_pos"
+],
+"laminar/B747/efis/min_ref_alt/capt/sel_dial_dn": [
+"laminar/B747/efis/min_ref_alt/capt/sel_dial_pos"
+],
+"laminar/B747/efis/ref_alt/capt/set_dial_up": [
+"laminar/B747/efis/ref_alt/capt/set_dial_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_pilot",
+"laminar/B747/efis/baro_ref/capt"
+],
+"laminar/B747/efis/ref_alt/capt/set_dial_dn": [
+"laminar/B747/efis/ref_alt/capt/set_dial_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_pilot",
+"laminar/B747/efis/baro_ref/capt"
+],
+"laminar/B747/efis/dh/capt/reset_switch": [
+"laminar/B747/efis/dh_reset/capt/switch_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_pilot",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_copilot",
+"laminar/B747/efis/baro_ref/capt",
+"laminar/B747/efis/baro_ref/fo"
+],
+"laminar/B747/efis/baro_ref/capt/sel_dial_up": [
+"laminar/B747/efis/baro_ref/capt/sel_dial_pos"
+],
+"laminar/B747/efis/baro_ref/capt/sel_dial_dn": [
+"laminar/B747/efis/baro_ref/capt/sel_dial_pos"
+],
+"laminar/B747/efis/baro_set/capt/sel_dial_up": [
+"laminar/B747/efis/baro/capt/set_dial_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot",
+"laminar/B747/efis/baro_std/capt/show_preselect",
+"laminar/B747/efis/baro/capt/preselect"
+],
+"laminar/B747/efis/baro_set/capt/sel_dial_dn": [
+"laminar/B747/efis/baro/capt/set_dial_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot",
+"laminar/B747/efis/baro_std/capt/show_preselect",
+"laminar/B747/efis/baro/capt/preselect"
+],
+"laminar/B747/efis/baro_std/capt/switch": [
+"laminar/B747/efis/baro_std/capt/switch_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot",
+"laminar/B747/efis/baro_std/capt/show_preselect",
+"laminar/B747/efis/baro/capt/preselect"
+],
+"laminar/B747/efis/fpv/capt/switch": [
+"laminar/B747/efis/fpv/capt/switch_pos"
+],
+"laminar/B747/efis/meters/capt/switch": [
+"laminar/B747/efis/meters/capt/switch_pos",
+"laminar/B747/efis/meters/capt/selected"
+],
+"laminar/B747/efis/min_ref_alt/fo/sel_dial_up": [
+"laminar/B747/efis/min_ref_alt/fo/sel_dial_pos"
+],
+"laminar/B747/efis/min_ref_alt/fo/sel_dial_dn": [
+"laminar/B747/efis/min_ref_alt/fo/sel_dial_pos"
+],
+"laminar/B747/efis/ref_alt/fo/set_dial_up": [
+"laminar/B747/efis/ref_alt/fo/set_dial_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_copilot",
+"laminar/B747/efis/baro_ref/fo"
+],
+"laminar/B747/efis/ref_alt/fo/set_dial_dn": [
+"laminar/B747/efis/ref_alt/fo/set_dial_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_copilot",
+"laminar/B747/efis/baro_ref/fo"
+],
+"laminar/B747/efis/dh/fo/reset_switch": [
+"laminar/B747/efis/dh_reset/fo/switch_pos",
+"laminar/B747/efis/dh_reset/capt/switch_pos",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_pilot",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_copilot",
+"laminar/B747/efis/baro_ref/capt",
+"laminar/B747/efis/baro_ref/fo"
+],
+"laminar/B747/efis/baro_ref/fo/sel_dial_up": [
+"laminar/B747/efis/baro_ref/fo/sel_dial_pos"
+],
+"laminar/B747/efis/baro_ref/fo/sel_dial_dn": [
+"laminar/B747/efis/baro_ref/fo/sel_dial_pos"
+],
+"laminar/B747/efis/baro_set/fo/sel_dial_up": [
+"laminar/B747/efis/baro/fo/set_dial_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_copilot",
+"laminar/B747/efis/baro_std/fo/show_preselect",
+"laminar/B747/efis/baro/fo/preselect"
+],
+"laminar/B747/efis/baro_set/fo/sel_dial_dn": [
+"laminar/B747/efis/baro/fo/set_dial_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_copilot",
+"laminar/B747/efis/baro_std/fo/show_preselect",
+"laminar/B747/efis/baro/fo/preselect"
+],
+"laminar/B747/efis/baro_std/fo/switch": [
+"laminar/B747/efis/baro_std/fo/switch_pos",
+"sim/cockpit2/gauges/actuators/barometer_setting_in_hg_copilot",
+"laminar/B747/efis/baro_std/fo/show_preselect",
+"laminar/B747/efis/baro/fo/preselect"
+],
+"laminar/B747/efis/fpv/fo/switch": [
+"laminar/B747/efis/fpv/fo/switch_pos"
+],
+"laminar/B747/efis/meters/fo/switch": [
+"laminar/B747/efis/meters/fo/switch_pos",
+"laminar/B747/efis/meters/fo/selected"
+],
+"laminar/B747/nd/mode/capt/sel_dial_up": [
+"laminar/B747/nd/mode/capt/sel_dial_pos",
+"laminar/B747/nd/map_center/capt",
+"sim/cockpit2/EFIS/map_mode"
+],
+"laminar/B747/nd/mode/capt/sel_dial_dn": [
+"laminar/B747/nd/mode/capt/sel_dial_pos",
+"sim/cockpit2/EFIS/map_mode",
+"laminar/B747/nd/map_center/capt"
+],
+"laminar/B747/nd/range/capt/sel_dial_up": [
+"laminar/B747/nd/range/capt/sel_dial_pos",
+"sim/cockpit2/EFIS/map_range",
+"laminar/B747/nd/range/fo/sel_dial_pos"
+],
+"laminar/B747/nd/range/capt/sel_dial_dn": [
+"laminar/B747/nd/range/capt/sel_dial_pos",
+"sim/cockpit2/EFIS/map_range",
+"laminar/B747/nd/range/fo/sel_dial_pos"
+],
+"laminar/B747/nd/center/capt/switch": [
+"laminar/B747/nd/center/capt/switch_pos",
+"laminar/B747/nd/map_center/capt",
+"laminar/B747/nd/map_center/fo"
+],
+"laminar/B747/nd/traffic/capt/switch": [
+"laminar/B747/nd/traffic/capt/switch_pos",
+"laminar/B747/nd/traffic/capt/selected"
+],
+"laminar/B747/nd/wxr/capt/switch": [
+"laminar/B747/nd/wxr/capt/switch_pos"
+],
+"laminar/B747/nd/sta/capt/switch": [
+"laminar/B747/nd/sta/capt/switch_pos",
+"laminar/B747/nd/data/capt/vor_ndb"
+],
+"laminar/B747/nd/wpt/capt/switch": [
+"laminar/B747/nd/wpt/capt/switch_pos",
+"laminar/B747/nd/data/capt/wpt"
+],
+"laminar/B747/nd/arpt/capt/switch": [
+"laminar/B747/nd/arpt/capt/switch_pos",
+"laminar/B747/nd/data/capt/apt"
+],
+"laminar/B747/nd/data/capt/switch": [
+"laminar/B747/nd/data/capt/switch_pos",
+"laminar/B747/nd/data/capt/on"
+],
+"laminar/B747/nd/pos/capt/switch": [
+"laminar/B747/nd/pos/capt/switch_pos",
+"laminar/B747/nd/pos/capt/on"
+],
+"laminar/B747/nd/terr/capt/switch": [
+"laminar/B747/nd/terr/capt/switch_pos",
+"laminar/B747/nd/data/capt/terr"
+],
+"laminar/B747/nd/mode/fo/sel_dial_up": [
+"laminar/B747/nd/mode/fo/sel_dial_pos",
+"laminar/B747/nd/map_center/fo",
+"sim/cockpit2/EFIS/map_mode_copilot"
+],
+"laminar/B747/nd/mode/fo/sel_dial_dn": [
+"laminar/B747/nd/mode/fo/sel_dial_pos",
+"sim/cockpit2/EFIS/map_mode_copilot",
+"laminar/B747/nd/map_center/fo"
+],
+"laminar/B747/nd/range/fo/sel_dial_up": [
+"laminar/B747/nd/range/fo/sel_dial_pos",
+"sim/cockpit2/EFIS/map_range_copilot"
+],
+"laminar/B747/nd/range/fo/sel_dial_dn": [
+"laminar/B747/nd/range/fo/sel_dial_pos",
+"sim/cockpit2/EFIS/map_range_copilot",
+"laminar/B747/nd/range/capt/sel_dial_pos"
+],
+"laminar/B747/nd/center/fo/switch": [
+"laminar/B747/nd/center/fo/switch_pos",
+"laminar/B747/nd/map_center/fo",
+"laminar/B747/nd/map_center/capt"
+],
+"laminar/B747/nd/traffic/fo/switch": [
+"laminar/B747/nd/traffic/fo/switch_pos",
+"laminar/B747/nd/traffic/fo/selected"
+],
+"laminar/B747/nd/wxr/fo/switch": [
+"laminar/B747/nd/wxr/fo/switch_pos"
+],
+"laminar/B747/nd/sta/fo/switch": [
+"laminar/B747/nd/sta/fo/switch_pos",
+"laminar/B747/nd/data/fo/vor_ndb"
+],
+"laminar/B747/nd/wpt/fo/switch": [
+"laminar/B747/nd/wpt/fo/switch_pos",
+"laminar/B747/nd/data/fo/wpt"
+],
+"laminar/B747/nd/arpt/fo/switch": [
+"laminar/B747/nd/arpt/fo/switch_pos",
+"laminar/B747/nd/data/fo/apt"
+],
+"laminar/B747/nd/data/fo/switch": [
+"laminar/B747/nd/data/fo/switch_pos",
+"laminar/B747/nd/data/fo/on"
+],
+"laminar/B747/nd/pos/fo/switch": [
+"laminar/B747/nd/pos/fo/switch_pos",
+"laminar/B747/nd/pos/fo/on"
+],
+"laminar/B747/nd/terr/fo/switch": [
+"laminar/B747/nd/terr/fo/switch_pos",
+"laminar/B747/nd/data/fo/terr"
+],
+"laminar/B747/dsp/eng_switch": [
+"laminar/B747/dsp/eng/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/stat_switch": [
+"laminar/B747/dsp/stat/switch_pos",
+"laminar/B747/dsp/synoptic_display",
+"laminar/B747/STAT/msg_page"
+],
+"laminar/B747/dsp/elec_switch": [
+"laminar/B747/dsp/elec/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/fuel_switch": [
+"laminar/B747/dsp/fuel/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/ecs_switch": [
+"laminar/B747/dsp/ecs/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/hyd_switch": [
+"laminar/B747/dsp/hyd/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/drs_switch": [
+"laminar/B747/dsp/drs/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/gear_switch": [
+"laminar/B747/dsp/gear/switch_pos",
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/dsp/canc_switch": [
+"laminar/B747/dsp/canc/switch_pos",
+"laminar/B747/CAS/msg_page",
+"laminar/B747/CAS/caut_adv_display"
+],
+"laminar/B747/dsp/rcl_switch": [
+"laminar/B747/dsp/rcl/switch_pos",
+"laminar/B747/CAS/msg_page",
+"laminar/B747/CAS/caut_adv_display",
+"laminar/B747/CAS/recall_ind"
+],
+"laminar/B747/clock/captain/chrono_switch": [
+"laminar/B747/clock/captain/chrono_switch_pos",
+"laminar/B747/clock/captain/chrono_mode"
+],
+"laminar/B747/glareshield/captain/chrono_switch": [
+"laminar/B747/glareshiled/captain/chrono_switch_pos",
+"laminar/B747/clock/captain/chrono_mode"
+],
+"laminar/B747/clock/captain/et_switch_up": [
+"laminar/B747/clock/captain/et_sel_switch_pos",
+"laminar/B747/clock/captain/et_mode"
+],
+"laminar/B747/clock/captain/et_switch_dn": [
+"laminar/B747/clock/captain/et_sel_switch_pos",
+"laminar/B747/clock/captain/et_mode"
+],
+"laminar/B747/clock/captain/date_switch": [
+"laminar/B747/clock/captain/date_switch_pos",
+"laminar/B747/clock/captain/gmt_display_mode"
+],
+"laminar/B747/clock/captain/set_switch_up": [
+"laminar/B747/clock/captain/set_switch_pos"
+],
+"laminar/B747/clock/captain/set_switch_dn": [
+"laminar/B747/clock/captain/set_switch_pos"
+],
+"laminar/B747/clock/fo/chrono_switch": [
+"laminar/B747/clock/fo/chrono_switch_pos",
+"laminar/B747/clock/fo/chrono_mode"
+],
+"laminar/B747/glareshield/fo/chrono_switch": [
+"laminar/B747/glareshiled/fo/chrono_switch_pos",
+"laminar/B747/clock/fo/chrono_mode"
+],
+"laminar/B747/clock/fo/et_switch_up": [
+"laminar/B747/clock/fo/et_sel_switch_pos",
+"laminar/B747/clock/fo/et_mode"
+],
+"laminar/B747/clock/fo/et_switch_dn": [
+"laminar/B747/clock/fo/et_sel_switch_pos",
+"laminar/B747/clock/fo/et_mode"
+],
+"laminar/B747/clock/fo/date_switch": [
+"laminar/B747/clock/fo/date_switch_pos",
+"laminar/B747/clock/fo/gmt_display_mode"
+],
+"laminar/B747/clock/fo/set_switch_up": [
+"laminar/B747/clock/fo/set_switch_pos"
+],
+"laminar/B747/clock/fo/set_switch_dn": [
+"laminar/B747/clock/fo/set_switch_pos"
+],
+"laminar/B747/ai/fltinst_quick_start": [],
+"laminar/B747/air/cabin_alt_auto/sel_dial_up": [
+"laminar/B747/air/cabin_alt_auto/sel_dial_pos"
+],
+"laminar/B747/air/cabin_alt_auto/sel_dial_dn": [
+"laminar/B747/air/cabin_alt_auto/sel_dial_pos"
+],
+"laminar/B747/air/equip_cooling/sel_dial_up": [
+"laminar/B747/air/equip_cooling/sel_dial_pos"
+],
+"laminar/B747/air/equip_cooling/sel_dial_dn": [
+"laminar/B747/air/equip_cooling/sel_dial_pos"
+],
+"laminar/B747/air/pack_ctrl_01/sel_dial_up": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[0]"
+],
+"laminar/B747/air/pack_ctrl_01/sel_dial_dn": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[0]"
+],
+"laminar/B747/air/pack_ctrl_02/sel_dial_up": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[1]"
+],
+"laminar/B747/air/pack_ctrl_02/sel_dial_dn": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[1]"
+],
+"laminar/B747/air/pack_ctrl_03/sel_dial_up": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[2]"
+],
+"laminar/B747/air/pack_ctrl_03/sel_dial_dn": [
+"laminar/B747/air/pack_ctrl/sel_dial_pos[2]"
+],
+"laminar/B747/air/landing_alt/button": [
+"laminar/B747/air/landing_alt/button_pos"
+],
+"laminar/B747/ai/air_quick_start": [],
+"laminar/B747/autopilot/button_switch/thrust_mode": [],
+"sim/engines/TOGA_power": [
+"laminar/B747/afds/toga_count"
+],
+"sim/autopilot/take_off_go_around": [
+"laminar/B747/autopilot/ias_mach/window_open",
+"laminar/B747/engines/autothrottle_active"
+],
+"laminar/B747/irs/align_now": [
+"laminar/B747/fms/notification[12]"
+],
+"laminar/B747/light/cockpit_lightsOn": [],
+"laminar/B747/light/cockpit_lightsOff": [
+"laminar/B747/light/flood/rheostat/captain_panel",
+"laminar/B747/light/map/rheostat/captain",
+"laminar/B747/light/chart/rheostat/captain",
+"laminar/B747/light/flood/rheostat/first_officer_panel",
+"laminar/B747/light/map/rheostat/first_officer",
+"laminar/B747/light/chart/rheostat/first_officer",
+"laminar/B747/light/map/rheostat/observer",
+"laminar/B747/light/flood/rheostat/mcp_panel",
+"laminar/B747/light/flood/rheostat/aisle_stand",
+"laminar/B747/light/flood/rheostat/overhead"
+],
+"laminar/B747/ai/lighting_quick_start": [],
+"laminar/B747/wxr/panel/L_tfr": [
+"laminar/B747/wxr/gcs_sel[0]",
+"laminar/B747/wxr/gcs_sel[1]",
+"laminar/B747/wxr/rt_sel"
+],
+"laminar/B747/wxr/panel/L_wx": [],
+"laminar/B747/wxr/panel/L_wxt": [],
+"laminar/B747/wxr/panel/L_map": [],
+"laminar/B747/wxr/panel/L_gcs": [],
+"laminar/B747/wxr/panel/R_tfr": [],
+"laminar/B747/wxr/panel/R_wx": [],
+"laminar/B747/wxr/panel/R_wxt": [],
+"laminar/B747/wxr/panel/R_map": [],
+"laminar/B747/wxr/panel/R_gcs": [],
+"laminar/B747/wxr/panel/lrt": [],
+"laminar/B747/wxr/panel/rrt": [],
+"laminar/B747/wxr/panel/test": [],
+"laminar/B747/wxr/panel/L_tilt_up": [],
+"laminar/B747/wxr/panel/L_tilt_dn": [],
+"laminar/B747/wxr/panel/R_tilt_up": [],
+"laminar/B747/wxr/panel/R_tilt_dn": [],
+"laminar/B747/wxr/panel/L_gain_up": [],
+"laminar/B747/wxr/panel/L_gain_dn": [],
+"laminar/B747/wxr/panel/R_gain_up": [],
+"laminar/B747/wxr/panel/R_gain_dn": [],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_01_up": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[0]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_01_dn": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[0]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_02_up": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[1]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_02_dn": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[1]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_03_up": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[2]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_03_dn": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[2]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_04_up": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[3]"
+],
+"laminar/B747/hydraulics/sel_dial/dmd_pump_04_dn": [
+"laminar/B747/hydraulics/dmd_pump/sel_dial_pos[3]"
+],
+"laminar/B747/ai/hyd_quick_start": [],
+"sim/transponder/transponder_ident": [
+"laminar/B747/flt_mgmt/transponder/ident_btn_pos"
+],
+"sim/transponder/transponder_12_up": [
+"laminar/B747/flt_mgmt/transponder_code/digts_12_dial_pos"
+],
+"sim/transponder/transponder_12_down": [
+"laminar/B747/flt_mgmt/transponder_code/digts_12_dial_pos"
+],
+"sim/transponder/transponder_34_up": [
+"laminar/B747/flt_mgmt/transponder_code/digts_34_dial_pos"
+],
+"sim/transponder/transponder_34_down": [
+"laminar/B747/flt_mgmt/transponder_code/digts_34_dial_pos"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_L_up": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[0]",
+"laminar/B747/flt_mgmt/iru/status[0]"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_L_dn": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[0]",
+"laminar/B747/flt_mgmt/iru/status[0]"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_C_up": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[1]",
+"laminar/B747/flt_mgmt/iru/status[1]"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_C_dn": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[1]",
+"laminar/B747/flt_mgmt/iru/status[1]"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_R_up": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[2]",
+"laminar/B747/flt_mgmt/iru/status[2]"
+],
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_R_dn": [
+"laminar/B747/flt_mgmt/iru/mode_sel_dial_pos[2]",
+"laminar/B747/flt_mgmt/iru/status[2]"
+],
+"laminar/B747/flt_mgmt/transponder/mode_sel_dial_up": [
+"laminar/B747/flt_mgmt/txpdr/mode_sel_pos",
+"sim/cockpit2/radios/actuators/transponder_mode"
+],
+"laminar/B747/flt_mgmt/transponder/mode_sel_dial_dn": [
+"laminar/B747/flt_mgmt/txpdr/mode_sel_pos",
+"sim/cockpit2/radios/actuators/transponder_mode"
+],
+"laminar/B747/flt_mgmt/transponder/sel_dial": [
+"laminar/B747/flt_mgmt/transponder/sel_dial_pos"
+],
+"laminar/B747/ai/fltmgmt_quick_start": [],
+"laminar/B747/autopilot/button_switch/speed_mode": [],
+"laminar/B747/button_switch/press_airspeed": [],
+"laminar/B747/button_switch/press_altitude": [],
+"laminar/B747/autopilot/ias_mach/sel_button": [],
+"laminar/B747/autopilot/button_switch/flch_mode": [],
+"laminar/B747/autopilot/button_switch/vs_mode": [],
+"laminar/B747/autopilot/button_switch/alt_hold_mode": [],
+"laminar/B747/autopilot/button_switch/VNAV": [],
+"laminar/B747/autopilot/button_switch/LNAV": [],
+"laminar/B747/autopilot/button_switch/heading_select": [],
+"laminar/B747/autopilot/button_switch/cmd_L": [],
+"laminar/B747/autopilot/button_switch/cmd_C": [],
+"laminar/B747/autopilot/button_switch/cmd_R": [],
+"laminar/B747/autopilot/slide_switch/disengage_bar": [],
+"laminar/B747/autopilot/button_switch/yoke_disengage_capt": [],
+"laminar/B747/autopilot/button_switch/yoke_disengage_fo": [],
+"laminar/B747/autopilot/button_switch/autothrottle_disco_L": [],
+"laminar/B747/autopilot/button_switch/autothrottle_disco_R": [],
+"laminar/B747/autopilot/mode_reset": [],
+"laminar/B747/ai/autopilot_quick_start": [],
+"laminar/B747/autopilot/approach": [],
+"laminar/B747/autopilot/button_switch/loc_mode": [],
+"sim/autopilot/knots_mach_toggle": [],
+"sim/autopilot/airspeed_up": [],
+"sim/autopilot/airspeed_down": [],
+"sim/autopilot/heading_up": [],
+"sim/autopilot/heading_down": [],
+"sim/autopilot/bank_limit_up": [],
+"sim/autopilot/bank_limit_down": [],
+"sim/autopilot/vertical_speed_up": [],
+"sim/autopilot/vertical_speed_down": [],
+"sim/autopilot/altitude_up": [],
+"sim/autopilot/altitude_down": [],
+"sim/autopilot/heading_hold": [],
+"laminar/B747/fdr/lnav": [],
+"laminar/B747/fdr/vnav": [],
+"laminar/B747/fdr/apon": [],
+"laminar/B747/fdr/apdisconnect": [],
+"laminar/B747/fdr/flch": [],
+"laminar/B747/fdr/vs": [],
+"laminar/B747/fdr/alt": [],
+"laminar/B747/fdr/toga": [],
+"laminar/B747/fdr/loc": [],
+"laminar/B747/fdr/app": [],
+"laminar/B747/fdr/altmod": [],
+"laminar/B747/fdr/spdmod": [],
+"laminar/B747/fdr/spd": [],
+"laminar/B747/fdr/headsel": [],
+"laminar/B747/fdr/headhold": [],
+"sim/operation/auto_board": [
+"sim/flightmodel2/misc/auto_board_in_progress"
+],
+"sim/operation/auto_start": [
+"sim/flightmodel2/misc/auto_start_in_progress"
+],
+"sim/operation/quick_start": [],
+"laminar/B747/fuel/fuel_jett/el_dial_up": [
+"laminar/B747/fuel/fuel_jettison/sel_dial_pos"
+],
+"laminar/B747/fuel/fuel_jett/sel_dial_dn": [
+"laminar/B747/fuel/fuel_jettison/sel_dial_pos"
+],
+"laminar/B747/fuel/fuel_control_1/toggle_switch": [
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/fuel/fuel_control_2/toggle_switch": [
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/fuel/fuel_control_3/toggle_switch": [
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/fuel/fuel_control_4/toggle_switch": [
+"laminar/B747/dsp/synoptic_display"
+],
+"laminar/B747/ai/fuel_quick_start": [],
+"laminar/B747/wxr/buttons/test": [
+"sim/cockpit2/EFIS/EFIS_weather_mode",
+"sim/cockpit2/EFIS/EFIS_weather_mode_copilot"
+],
+"laminar/B747/wxr/buttons/rr": [],
+"laminar/B747/wxr/buttons/lr": [],
+"laminar/B747/wxr/buttons/cpt_ftr": [],
+"laminar/B747/wxr/buttons/fo_ftr": [],
+"laminar/B747/rtp_L/off_switch": [],
+"laminar/B747/rtp_L/vhf_L/sel_switch": [],
+"laminar/B747/rtp_L/vhf_C/sel_switch": [],
+"laminar/B747/rtp_L/vhf_R/sel_switch": [],
+"laminar/B747/rtp_L/hf_L/sel_switch": [],
+"laminar/B747/rtp_L/am/sel_switch": [],
+"laminar/B747/rtp_L/hf_R/sel_switch": [],
+"laminar/B747/rtp_L/freq_txfr/sel_switch": [],
+"laminar/B747/rtp_L/freq_MHz/sel_dial_up": [
+"laminar/B747/comm/rtp_L/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_L/freq_MHz/sel_dial_dn": [
+"laminar/B747/comm/rtp_L/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_L/freq_khz/sel_dial_up": [
+"laminar/B747/comm/rtp_L/freq_khz/sel_dial_pos"
+],
+"laminar/B747/rtp_L/freq_khz/sel_dial_dn": [
+"laminar/B747/comm/rtp_L/freq_khz/sel_dial_pos"
+],
+"laminar/B747/rtp_C/off_switch": [
+"laminar/B747/comm/rtp_C/off_status",
+"laminar/B747/comm/rtp_C/lcd_to_display"
+],
+"laminar/B747/rtp_C/vhf_L/sel_switch": [],
+"laminar/B747/rtp_C/vhf_C/sel_switch": [],
+"laminar/B747/rtp_C/vhf_R/sel_switch": [],
+"laminar/B747/rtp_C/hf_L/sel_switch": [],
+"laminar/B747/rtp_C/am/sel_switch": [],
+"laminar/B747/rtp_C/hf_R/sel_switch": [],
+"laminar/B747/rtp_C/freq_txfr/sel_switch": [],
+"laminar/B747/rtp_C/freq_MHz/sel_dial_up": [
+"laminar/B747/comm/rtp_C/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_C/freq_MHz/sel_dial_dn": [
+"laminar/B747/comm/rtp_C/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_C/freq_khz/sel_dial_up": [
+"laminar/B747/comm/rtp_C/freq_khz/sel_dial_pos"
+],
+"laminar/B747/rtp_C/freq_khz/sel_dial_dn": [
+"laminar/B747/comm/rtp_C/freq_khz/sel_dial_pos"
+],
+"laminar/B747/rtp_R/off_switch": [
+"laminar/B747/comm/rtp_R/off_status",
+"laminar/B747/comm/rtp_R/lcd_to_display"
+],
+"laminar/B747/rtp_R/vhf_L/sel_switch": [],
+"laminar/B747/rtp_R/vhf_C/sel_switch": [],
+"laminar/B747/rtp_R/vhf_R/sel_switch": [],
+"laminar/B747/rtp_R/hf_L/sel_switch": [],
+"laminar/B747/rtp_R/am/sel_switch": [],
+"laminar/B747/rtp_R/hf_R/sel_switch": [],
+"laminar/B747/rtp_R/freq_txfr/sel_switch": [],
+"laminar/B747/rtp_R/freq_MHz/sel_dial_up": [
+"laminar/B747/comm/rtp_R/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_R/freq_MHz/sel_dial_dn": [
+"laminar/B747/comm/rtp_R/freq_MHz/sel_dial_pos"
+],
+"laminar/B747/rtp_R/freq_khz/sel_dial_up": [
+"laminar/B747/comm/rtp_R/freq_khz/sel_dial_pos"
+],
+"laminar/B747/rtp_R/freq_khz/sel_dial_dn": [
+"laminar/B747/comm/rtp_R/freq_khz/sel_dial_pos"
+],
+"laminar/B747/ap_L/vhf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[0]",
+"laminar/B747/ap_L/vhf_L/audio_status"
+],
+"laminar/B747/ap_L/vhf_C/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[1]",
+"laminar/B747/ap_L/vhf_C/audio_status"
+],
+"laminar/B747/ap_L/vhf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[2]",
+"laminar/B747/ap_L/vhf_R/audio_status"
+],
+"laminar/B747/ap_L/flt/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[3]",
+"laminar/B747/ap_L/flt/audio_status"
+],
+"laminar/B747/ap_L/cab/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[4]",
+"laminar/B747/ap_L/cab/audio_status"
+],
+"laminar/B747/ap_L/pa/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[5]",
+"laminar/B747/ap_L/pa/audio_status"
+],
+"laminar/B747/ap_L/hf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[6]",
+"laminar/B747/ap_L/hf_L/audio_status"
+],
+"laminar/B747/ap_L/hf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[7]",
+"laminar/B747/ap_L/hf_R/audio_status"
+],
+"laminar/B747/ap_L/sat_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[8]",
+"laminar/B747/ap_L/sat_L/audio_status"
+],
+"laminar/B747/ap_L/sat_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[9]",
+"laminar/B747/ap_L/sat_R/audio_status"
+],
+"laminar/B747/ap_L/vhf_L/audio_sel_switch": [
+"laminar/B747/ap_L/vhf_L/audio_status"
+],
+"laminar/B747/ap_L/vhf_C/audio_sel_switch": [
+"laminar/B747/ap_L/vhf_C/audio_status"
+],
+"laminar/B747/ap_L/vhf_R/audio_sel_switch": [
+"laminar/B747/ap_L/vhf_R/audio_status"
+],
+"laminar/B747/ap_L/flt/audio_sel_switch": [
+"laminar/B747/ap_L/flt/audio_status"
+],
+"laminar/B747/ap_L/cab/audio_sel_switch": [
+"laminar/B747/ap_L/cab/audio_status"
+],
+"laminar/B747/ap_L/pa/audio_sel_switch": [
+"laminar/B747/ap_L/pa/audio_status"
+],
+"laminar/B747/ap_L/hf_L/audio_sel_switch": [
+"laminar/B747/ap_L/hf_L/audio_status"
+],
+"laminar/B747/ap_L/hf_R/audio_sel_switch": [
+"laminar/B747/ap_L/hf_R/audio_status"
+],
+"laminar/B747/ap_L/sat_L/audio_sel_switch": [
+"laminar/B747/ap_L/sat_L/audio_status"
+],
+"laminar/B747/ap_L/sat_R/audio_sel_switch": [
+"laminar/B747/ap_L/sat_R/audio_status"
+],
+"laminar/B747/ap_L/spkr/audio_sel_switch": [
+"laminar/B747/ap_L/spkr/audio_status"
+],
+"laminar/B747/ap_L/vor_adf/audio_sel_switch": [
+"laminar/B747/ap_L/vor_adf/audio_status"
+],
+"laminar/B747/ap_L/app_mkr/audio_sel_switch": [
+"laminar/B747/ap_L/app_mkr/audio_status"
+],
+"laminar/B747/ap_L/ptt/sel_switch_up": [],
+"laminar/B747/ap_L/ptt/sel_switch_dn": [],
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_up": [
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_dn": [
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_L/nav_filter/sel_dial_up": [
+"laminar/B747/ap_L/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_L/nav_filter/sel_dial_dn": [
+"laminar/B747/ap_L/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_L/app_rcvr/sel_dial_up": [
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_L/app_rcvr/sel_dial_dn": [
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/comm/ap_L/vhf_L_audio/vol_up": [
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_L/vhf_L_audio/vol_dn": [
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_L/vhf_R_audio/vol_up": [
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_L/vhf_R_audio/vol_dn": [
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_L/vhf_C_audio/vol_up": [
+"laminar/B747/ap_L/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_L/vhf_C_audio/vol_dn": [
+"laminar/B747/ap_L/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_L/flt_audio/vol_up": [
+"laminar/B747/ap_L/flt/audio_vol"
+],
+"laminar/B747/comm/ap_L/flt_audio/vol_dn": [
+"laminar/B747/ap_L/flt/audio_vol"
+],
+"laminar/B747/comm/ap_L/cab_audio/vol_up": [
+"laminar/B747/ap_L/cab/audio_vol"
+],
+"laminar/B747/comm/ap_L/cab_audio/vol_dn": [
+"laminar/B747/ap_L/cab/audio_vol"
+],
+"laminar/B747/comm/ap_L/pa_audio/vol_up": [
+"laminar/B747/ap_L/pa/audio_vol"
+],
+"laminar/B747/comm/ap_L/pa_audio/vol_dn": [
+"laminar/B747/ap_L/pa/audio_vol"
+],
+"laminar/B747/comm/ap_L/hf_L_audio/vol_up": [
+"laminar/B747/ap_L/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_L/hf_L_audio/vol_dn": [
+"laminar/B747/ap_L/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_L/hf_R_audio/vol_up": [
+"laminar/B747/ap_L/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_L/hf_R_audio/vol_dn": [
+"laminar/B747/ap_L/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_L/sat_L_audio/vol_up": [
+"laminar/B747/ap_L/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_L/sat_L_audio/vol_dn": [
+"laminar/B747/ap_L/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_L/sat_R_audio/vol_up": [
+"laminar/B747/ap_L/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_L/sat_R_audio/vol_dn": [
+"laminar/B747/ap_L/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_L/spkr_audio/vol_up": [
+"laminar/B747/ap_L/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_L/spkr_audio/vol_dn": [
+"laminar/B747/ap_L/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_L/vor_adf_audio/vol_up": [
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"laminar/B747/ap_C/vor_adf/audio_vol",
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_L/vor_adf_audio/vol_dn": [
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"laminar/B747/ap_C/vor_adf/audio_vol",
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_L/app_mkr_audio/vol_up": [
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/comm/ap_L/app_mkr_audio/vol_dn": [
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/ap_C/vhf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[10]",
+"laminar/B747/ap_C/vhf_L/audio_status"
+],
+"laminar/B747/ap_C/vhf_C/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[11]",
+"laminar/B747/ap_C/vhf_C/audio_status"
+],
+"laminar/B747/ap_C/vhf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[12]",
+"laminar/B747/ap_C/vhf_R/audio_status"
+],
+"laminar/B747/ap_C/flt/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[13]",
+"laminar/B747/ap_C/flt/audio_status"
+],
+"laminar/B747/ap_C/cab/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[14]",
+"laminar/B747/ap_C/cab/audio_status"
+],
+"laminar/B747/ap_C/pa/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[15]",
+"laminar/B747/ap_C/pa/audio_status"
+],
+"laminar/B747/ap_C/hf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[16]",
+"laminar/B747/ap_C/hf_L/audio_status"
+],
+"laminar/B747/ap_C/hf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[17]",
+"laminar/B747/ap_C/hf_R/audio_status"
+],
+"laminar/B747/ap_C/sat_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[18]",
+"laminar/B747/ap_C/sat_L/audio_status"
+],
+"laminar/B747/ap_C/sat_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[19]",
+"laminar/B747/ap_C/sat_R/audio_status"
+],
+"laminar/B747/ap_C/vhf_L/audio_sel_switch": [
+"laminar/B747/ap_C/vhf_L/audio_status"
+],
+"laminar/B747/ap_C/vhf_C/audio_sel_switch": [
+"laminar/B747/ap_C/vhf_C/audio_status"
+],
+"laminar/B747/ap_C/vhf_R/audio_sel_switch": [
+"laminar/B747/ap_C/vhf_R/audio_status"
+],
+"laminar/B747/ap_C/flt/audio_sel_switch": [
+"laminar/B747/ap_C/flt/audio_status"
+],
+"laminar/B747/ap_C/cab/audio_sel_switch": [
+"laminar/B747/ap_C/cab/audio_status"
+],
+"laminar/B747/ap_C/pa/audio_sel_switch": [
+"laminar/B747/ap_C/pa/audio_status"
+],
+"laminar/B747/ap_C/hf_L/audio_sel_switch": [
+"laminar/B747/ap_C/hf_L/audio_status"
+],
+"laminar/B747/ap_C/hf_R/audio_sel_switch": [
+"laminar/B747/ap_C/hf_R/audio_status"
+],
+"laminar/B747/ap_C/sat_L/audio_sel_switch": [
+"laminar/B747/ap_C/sat_L/audio_status"
+],
+"laminar/B747/ap_C/sat_R/audio_sel_switch": [
+"laminar/B747/ap_C/sat_R/audio_status"
+],
+"laminar/B747/ap_C/spkr/audio_sel_switch": [
+"laminar/B747/ap_C/spkr/audio_status"
+],
+"laminar/B747/ap_C/vor_adf/audio_sel_switch": [
+"laminar/B747/ap_C/vor_adf/audio_status"
+],
+"laminar/B747/ap_C/app_mkr/audio_sel_switch": [
+"laminar/B747/ap_C/app_mkr/audio_status"
+],
+"laminar/B747/ap_C/ptt/sel_switch_up": [],
+"laminar/B747/ap_C/ptt/sel_switch_dn": [],
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_up": [
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_dn": [
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_C/nav_filter/sel_dial_up": [
+"laminar/B747/ap_C/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_C/nav_filter/sel_dial_dn": [
+"laminar/B747/ap_C/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_C/app_rcvr/sel_dial_up": [
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_C/app_rcvr/sel_dial_dn": [
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/comm/ap_C/vhf_L_audio/vol_up": [
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_C/vhf_L_audio/vol_dn": [
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_C/vhf_R_audio/vol_up": [
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_C/vhf_R_audio/vol_dn": [
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_C/vhf_C_audio/vol_up": [
+"laminar/B747/ap_C/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_C/vhf_C_audio/vol_dn": [
+"laminar/B747/ap_C/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_C/flt_audio/vol_up": [
+"laminar/B747/ap_C/flt/audio_vol"
+],
+"laminar/B747/comm/ap_C/flt_audio/vol_dn": [
+"laminar/B747/ap_C/flt/audio_vol"
+],
+"laminar/B747/comm/ap_C/cab_audio/vol_up": [
+"laminar/B747/ap_C/cab/audio_vol"
+],
+"laminar/B747/comm/ap_C/cab_audio/vol_dn": [
+"laminar/B747/ap_C/cab/audio_vol"
+],
+"laminar/B747/comm/ap_C/pa_audio/vol_up": [
+"laminar/B747/ap_C/pa/audio_vol"
+],
+"laminar/B747/comm/ap_C/pa_audio/vol_dn": [
+"laminar/B747/ap_C/pa/audio_vol"
+],
+"laminar/B747/comm/ap_C/hf_L_audio/vol_up": [
+"laminar/B747/ap_C/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_C/hf_L_audio/vol_dn": [
+"laminar/B747/ap_C/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_C/hf_R_audio/vol_up": [
+"laminar/B747/ap_C/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_C/hf_R_audio/vol_dn": [
+"laminar/B747/ap_C/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_C/sat_L_audio/vol_up": [
+"laminar/B747/ap_C/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_C/sat_L_audio/vol_dn": [
+"laminar/B747/ap_C/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_C/sat_R_audio/vol_up": [
+"laminar/B747/ap_C/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_C/sat_R_audio/vol_dn": [
+"laminar/B747/ap_C/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_C/spkr_audio/vol_up": [
+"laminar/B747/ap_C/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_C/spkr_audio/vol_dn": [
+"laminar/B747/ap_C/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_C/vor_adf_audio/vol_up": [
+"laminar/B747/ap_C/vor_adf/audio_vol",
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_C/vor_adf_audio/vol_dn": [
+"laminar/B747/ap_C/vor_adf/audio_vol",
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_C/app_mkr_audio/vol_up": [
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/comm/ap_C/app_mkr_audio/vol_dn": [
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/ap_R/vhf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[20]",
+"laminar/B747/ap_R/vhf_L/audio_status"
+],
+"laminar/B747/ap_R/vhf_C/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[21]",
+"laminar/B747/ap_R/vhf_C/audio_status"
+],
+"laminar/B747/ap_R/vhf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[22]",
+"laminar/B747/ap_R/vhf_R/audio_status"
+],
+"laminar/B747/ap_R/flt/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[23]",
+"laminar/B747/ap_R/flt/audio_status"
+],
+"laminar/B747/ap_R/cab/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[24]",
+"laminar/B747/ap_R/cab/audio_status"
+],
+"laminar/B747/ap_R/pa/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[25]",
+"laminar/B747/ap_R/pa/audio_status"
+],
+"laminar/B747/ap_R/hf_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[26]",
+"laminar/B747/ap_R/hf_L/audio_status"
+],
+"laminar/B747/ap_R/hf_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[27]",
+"laminar/B747/ap_R/hf_R/audio_status"
+],
+"laminar/B747/ap_R/sat_L/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[28]",
+"laminar/B747/ap_R/sat_L/audio_status"
+],
+"laminar/B747/ap_R/sat_R/xmt_sel_switch": [
+"laminar/B747/ap/button_sw_pos[29]",
+"laminar/B747/ap_R/sat_R/audio_status"
+],
+"laminar/B747/ap_R/vhf_L/audio_sel_switch": [
+"laminar/B747/ap_R/vhf_L/audio_status"
+],
+"laminar/B747/ap_R/vhf_C/audio_sel_switch": [
+"laminar/B747/ap_R/vhf_C/audio_status"
+],
+"laminar/B747/ap_R/vhf_R/audio_sel_switch": [
+"laminar/B747/ap_R/vhf_R/audio_status"
+],
+"laminar/B747/ap_R/flt/audio_sel_switch": [
+"laminar/B747/ap_R/flt/audio_status"
+],
+"laminar/B747/ap_R/cab/audio_sel_switch": [
+"laminar/B747/ap_R/cab/audio_status"
+],
+"laminar/B747/ap_R/pa/audio_sel_switch": [
+"laminar/B747/ap_R/pa/audio_status"
+],
+"laminar/B747/ap_R/hf_L/audio_sel_switch": [
+"laminar/B747/ap_R/hf_L/audio_status"
+],
+"laminar/B747/ap_R/hf_R/audio_sel_switch": [
+"laminar/B747/ap_R/hf_R/audio_status"
+],
+"laminar/B747/ap_R/sat_L/audio_sel_switch": [
+"laminar/B747/ap_R/sat_L/audio_status"
+],
+"laminar/B747/ap_R/sat_R/audio_sel_switch": [
+"laminar/B747/ap_R/sat_R/audio_status"
+],
+"laminar/B747/ap_R/spkr/audio_sel_switch": [
+"laminar/B747/ap_R/spkr/audio_status"
+],
+"laminar/B747/ap_R/vor_adf/audio_sel_switch": [
+"laminar/B747/ap_R/vor_adf/audio_status"
+],
+"laminar/B747/ap_R/app_mkr/audio_sel_switch": [
+"laminar/B747/ap_R/app_mkr/audio_status"
+],
+"laminar/B747/ap_R/ptt/sel_switch_up": [],
+"laminar/B747/ap_R/ptt/sel_switch_dn": [],
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_up": [
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_dn": [
+"laminar/B747/ap_R/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/vor_adf_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/vor_adf_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_R/nav_filter/sel_dial_up": [
+"laminar/B747/ap_R/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_R/nav_filter/sel_dial_dn": [
+"laminar/B747/ap_R/nav_filter/sel_dial_pos"
+],
+"laminar/B747/ap_R/app_rcvr/sel_dial_up": [
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/ap_R/app_rcvr/sel_dial_dn": [
+"laminar/B747/ap_R/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_C/app_rcvr/sel_dial_pos",
+"laminar/B747/ap_L/app_rcvr/sel_dial_pos"
+],
+"laminar/B747/comm/ap_R/vhf_L_audio/vol_up": [
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_R/vhf_L_audio/vol_dn": [
+"laminar/B747/ap_R/vhf_L/audio_vol",
+"laminar/B747/ap_C/vhf_L/audio_vol",
+"laminar/B747/ap_L/vhf_L/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com1"
+],
+"laminar/B747/comm/ap_R/vhf_R_audio/vol_up": [
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_R/vhf_R_audio/vol_dn": [
+"laminar/B747/ap_R/vhf_R/audio_vol",
+"laminar/B747/ap_C/vhf_R/audio_vol",
+"laminar/B747/ap_L/vhf_R/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_com2"
+],
+"laminar/B747/comm/ap_R/vhf_C_audio/vol_up": [
+"laminar/B747/ap_R/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_R/vhf_C_audio/vol_dn": [
+"laminar/B747/ap_R/vhf_C/audio_vol"
+],
+"laminar/B747/comm/ap_R/flt_audio/vol_up": [
+"laminar/B747/ap_R/flt/audio_vol"
+],
+"laminar/B747/comm/ap_R/flt_audio/vol_dn": [
+"laminar/B747/ap_R/flt/audio_vol"
+],
+"laminar/B747/comm/ap_R/cab_audio/vol_up": [
+"laminar/B747/ap_R/cab/audio_vol"
+],
+"laminar/B747/comm/ap_R/cab_audio/vol_dn": [
+"laminar/B747/ap_R/cab/audio_vol"
+],
+"laminar/B747/comm/ap_R/pa_audio/vol_up": [
+"laminar/B747/ap_R/pa/audio_vol"
+],
+"laminar/B747/comm/ap_R/pa_audio/vol_dn": [
+"laminar/B747/ap_R/pa/audio_vol"
+],
+"laminar/B747/comm/ap_R/hf_L_audio/vol_up": [
+"laminar/B747/ap_R/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_R/hf_L_audio/vol_dn": [
+"laminar/B747/ap_R/hf_L/audio_vol"
+],
+"laminar/B747/comm/ap_R/hf_R_audio/vol_up": [
+"laminar/B747/ap_R/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_R/hf_R_audio/vol_dn": [
+"laminar/B747/ap_R/hf_R/audio_vol"
+],
+"laminar/B747/comm/ap_R/sat_L_audio/vol_up": [
+"laminar/B747/ap_R/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_R/sat_L_audio/vol_dn": [
+"laminar/B747/ap_R/sat_L/audio_vol"
+],
+"laminar/B747/comm/ap_R/sat_R_audio/vol_up": [
+"laminar/B747/ap_R/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_R/sat_R_audio/vol_dn": [
+"laminar/B747/ap_R/sat_R/audio_vol"
+],
+"laminar/B747/comm/ap_R/spkr_audio/vol_up": [
+"laminar/B747/ap_R/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_R/spkr_audio/vol_dn": [
+"laminar/B747/ap_R/spkr/audio_vol"
+],
+"laminar/B747/comm/ap_R/vor_adf_audio/vol_up": [
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_R/vor_adf_audio/vol_dn": [
+"laminar/B747/ap_R/vor_adf/audio_vol",
+"laminar/B747/ap_L/vor_adf/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_nav1",
+"sim/cockpit2/radios/actuators/audio_volume_nav2",
+"sim/cockpit2/radios/actuators/audio_volume_adf1",
+"sim/cockpit2/radios/actuators/audio_volume_adf2"
+],
+"laminar/B747/comm/ap_R/app_mkr_audio/vol_up": [
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/comm/ap_R/app_mkr_audio/vol_dn": [
+"laminar/B747/ap_R/app_mkr/audio_vol",
+"laminar/B747/ap_L/app_mkr/audio_vol",
+"laminar/B747/ap_C/app_mkr/audio_vol",
+"sim/cockpit2/radios/actuators/audio_volume_mark"
+],
+"laminar/B747/ai/com_quick_start": [],
+"laminar/B747/safety/no_smoking/sel_dial_up": [],
+"laminar/B747/safety/no_smoking/sel_dial_dn": [
+"laminar/B747/safety/no_smoking/sel_dial_pos"
+],
+"laminar/B747/safety/seat_belts/sel_dial_up": [
+"laminar/B747/safety/seat_belts/sel_dial_pos"
+],
+"laminar/B747/safety/seat_belts/sel_dial_dn": [
+"laminar/B747/safety/seat_belts/sel_dial_pos"
+],
+"laminar/B747/ai/safety_quick_start": [],
+"laminar/B747/gear/overrideUp": [],
+"laminar/B747/gear/overrideDown": [],
+"laminar/B747/gear/overrideOff": [],
+"sim/flight_controls/landing_gear_up": [],
+"sim/flight_controls/landing_gear_down": [],
+"sim/flight_controls/landing_gear_off": [],
+"sim/flight_controls/landing_gear_toggle": [],
+"laminar/B747/gear_lock/override": [
+"laminar/B747/gear_lock_ovrd/position"
+],
+"laminar/B747/gear/autobrakes/sel_dial_up": [
+"laminar/B747/gear/autobrakes/sel_dial_pos",
+"sim/cockpit2/switches/auto_brake_level"
+],
+"laminar/B747/gear/autobrakes/sel_dial_dn": [
+"laminar/B747/gear/autobrakes/sel_dial_pos",
+"sim/cockpit2/switches/auto_brake_level"
+],
+"laminar/B747/ai/gear_quick_start": [],
+"laminar/B747/misc/cockpit_door_toggle": [],
+"laminar/B747/misc/cockpit_door_open": [
+"sim/cockpit2/switches/door_open[9]",
+"sim/flightmodel2/misc/door_open_ratio[9]"
+],
+"laminar/B747/misc/cockpit_door_close": [],
+"laminar/B747/fire/button/fire_ovht_test": [
+"laminar/B747/fire/fire_ovht/button_pos"
+],
+"laminar/B747/fire/engine01/ext_switch_arm": [],
+"laminar/B747/fire/engine02/ext_switch_arm": [],
+"laminar/B747/fire/engine03/ext_switch_arm": [],
+"laminar/B747/fire/engine04/ext_switch_arm": [],
+"laminar/B747/fire/engine01/ext_switch_A": [],
+"laminar/B747/fire/engine01/ext_switch_B": [],
+"laminar/B747/fire/engine02/ext_switch_A": [],
+"laminar/B747/fire/engine02/ext_switch_B": [],
+"laminar/B747/fire/engine03/ext_switch_A": [],
+"laminar/B747/fire/engine03/ext_switch_B": [],
+"laminar/B747/fire/engine04/ext_switch_A": [],
+"laminar/B747/fire/engine04/ext_switch_B": [],
+"laminar/B747/ai/fire_quick_start": [],
+"laminar/B747/antiice/wndshlsd_wiper_L/sel_dial_up": [
+"laminar/B747/antiice/wndshlsd_wiper_L/sel_dial_pos"
+],
+"laminar/B747/antiice/wndshlsd_wiper_L/sel_dial_dn": [
+"laminar/B747/antiice/wndshlsd_wiper_L/sel_dial_pos"
+],
+"laminar/B747/antiice/wndshlsd_wiper_R/sel_dial_up": [
+"laminar/B747/antiice/wndshlsd_wiper_R/sel_dial_pos"
+],
+"laminar/B747/antiice/wndshlsd_wiper_R/sel_dial_dn": [
+"laminar/B747/antiice/wndshlsd_wiper_R/sel_dial_pos"
+],
+"laminar/B747/ai/antiice_quick_start": [],
+"sim/autopilot/level_change": [],
+"sim/autopilot/vertical_speed": [],
+"sim/electrical/battery_1_on": [],
+"sim/electrical/battery_1_off": [],
+"sim/electrical/batteries_toggle": [],
+"sim/electrical/GPU_on": [
+"laminar/B747/elec_ext_pwr_1/switch_mode"
+],
+"sim/electrical/GPU_off": [
+"laminar/B747/elec_ext_pwr_1/switch_mode"
+],
+"sim/electrical/GPU_toggle": [
+"laminar/B747/elec_ext_pwr_1/switch_mode"
+],
+"sim/electrical/generator_1_on": [],
+"sim/electrical/generator_2_on": [],
+"sim/electrical/generator_3_on": [],
+"sim/electrical/generator_4_on": [],
+"sim/electrical/generator_1_off": [],
+"sim/electrical/generator_2_off": [],
+"sim/electrical/generator_3_off": [],
+"sim/electrical/generator_4_off": [],
+"sim/electrical/generators_toggle": [],
+"sim/electrical/cross_tie_on": [],
+"sim/electrical/cross_tie_off": [],
+"sim/electrical/cross_tie_toggle": [],
+"sim/flight_controls/hydraulic_on": [],
+"sim/flight_controls/hydraulic_off": [],
+"sim/flight_controls/hydraulic_tog": [],
+"laminar/B747/button_switch/warn_caut_capt": [
+"laminar/B747/button_switch/position[87]",
+"laminar/B747/warning/master_warning",
+"laminar/B747/warning/master_caution",
+"laminar/B747/warning/master_caution_audio"
+],
+"laminar/B747/button_switch/warn_caut_fo": [
+"laminar/B747/button_switch/position[88]",
+"laminar/B747/warning/master_warning",
+"laminar/B747/warning/master_caution",
+"laminar/B747/warning/master_caution_audio"
+],
+"laminar/B747/button_switch/altn_flap": [
+"laminar/B747/button_switch/position[0]"
+],
+"laminar/B747/button_switch/altn_nose_gear_extend": [
+"laminar/B747/button_switch/position[1]"
+],
+"laminar/B747/button_switch/altn_wing_gear_extend": [
+"laminar/B747/button_switch/position[2]"
+],
+"laminar/B747/button_switch/gnd_prox_gs_inhibit": [
+"laminar/B747/button_switch/position[3]"
+],
+"laminar/B747/button_switch/gnd_prox_flap_ovrd": [
+"laminar/B747/button_switch/position[4]"
+],
+"laminar/B747/button_switch/gnd_prox_gear_ovrd": [
+"laminar/B747/button_switch/position[5]"
+],
+"laminar/B747/button_switch/gnd_prox_terr_ovrd": [
+"laminar/B747/button_switch/position[6]"
+],
+"laminar/B747/button_switch/elec_eng_ctrl_1": [
+"laminar/B747/button_switch/position[7]"
+],
+"laminar/B747/button_switch/elec_eng_ctrl_2": [
+"laminar/B747/button_switch/position[8]"
+],
+"laminar/B747/button_switch/elec_eng_ctrl_3": [
+"laminar/B747/button_switch/position[9]"
+],
+"laminar/B747/button_switch/elec_eng_ctrl_4": [
+"laminar/B747/button_switch/position[10]"
+],
+"laminar/B747/button_switch/elec_util_L": [
+"laminar/B747/button_switch/position[11]"
+],
+"laminar/B747/button_switch/elec_util_R": [
+"laminar/B747/button_switch/position[12]"
+],
+"laminar/B747/button_switch/elec_battery": [
+"laminar/B747/button_switch/position[13]",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_pilot",
+"sim/cockpit2/gauges/actuators/radio_altimeter_bug_ft_copilot",
+"laminar/B747/efis/baro_ref/capt",
+"laminar/B747/efis/baro_ref/fo"
+],
+"laminar/B747/button_switch/elec_ext_pwr_1": [
+"laminar/B747/button_switch/position[14]",
+"laminar/B747/elec_ext_pwr_1/switch_mode",
+"laminar/B747/apu_pwr_1/switch_mode"
+],
+"laminar/B747/button_switch/elec_ext_pwr_2": [
+"laminar/B747/button_switch/position[15]",
+"laminar/B747/elec_ext_pwr_2/switch_mode",
+"laminar/B747/apu_pwr_2/switch_mode"
+],
+"laminar/B747/button_switch/elec_apu_gen_1": [
+"laminar/B747/button_switch/position[16]",
+"laminar/B747/apu_pwr_1/switch_mode",
+"laminar/B747/elec_ext_pwr_1/switch_mode"
+],
+"laminar/B747/button_switch/elec_apu_gen_2": [
+"laminar/B747/button_switch/position[17]",
+"laminar/B747/apu_pwr_2/switch_mode",
+"laminar/B747/elec_ext_pwr_2/switch_mode"
+],
+"laminar/B747/button_switch/elec_bus_tie_1": [
+"laminar/B747/button_switch/position[18]"
+],
+"laminar/B747/button_switch/elec_bus_tie_2": [
+"laminar/B747/button_switch/position[19]"
+],
+"laminar/B747/button_switch/elec_bus_tie_3": [
+"laminar/B747/button_switch/position[20]"
+],
+"laminar/B747/button_switch/elec_bus_tie_4": [
+"laminar/B747/button_switch/position[21]"
+],
+"laminar/B747/button_switch/elec_gen_ctrl_1": [
+"laminar/B747/button_switch/position[22]"
+],
+"laminar/B747/button_switch/elec_gen_ctrl_2": [
+"laminar/B747/button_switch/position[23]"
+],
+"laminar/B747/button_switch/elec_gen_ctrl_3": [
+"laminar/B747/button_switch/position[24]"
+],
+"laminar/B747/button_switch/elec_gen_ctrl_4": [
+"laminar/B747/button_switch/position[25]"
+],
+"laminar/B747/button_switch/elec_drive_disc_1": [
+"laminar/B747/button_switch/position[26]",
+"laminar/B747/electrical/generator/drive_disc_status[0]"
+],
+"laminar/B747/button_switch/elec_drive_disc_2": [
+"laminar/B747/button_switch/position[27]",
+"laminar/B747/electrical/generator/drive_disc_status[1]"
+],
+"laminar/B747/button_switch/elec_drive_disc_3": [
+"laminar/B747/button_switch/position[28]",
+"laminar/B747/electrical/generator/drive_disc_status[2]"
+],
+"laminar/B747/button_switch/elec_drive_disc_4": [
+"laminar/B747/button_switch/position[29]",
+"laminar/B747/electrical/generator/drive_disc_status[3]"
+],
+"laminar/B747/button_switch/hyd_pump_1": [
+"laminar/B747/button_switch/position[30]"
+],
+"laminar/B747/button_switch/hyd_pump_2": [
+"laminar/B747/button_switch/position[31]"
+],
+"laminar/B747/button_switch/hyd_pump_3": [
+"laminar/B747/button_switch/position[32]"
+],
+"laminar/B747/button_switch/hyd_pump_4": [
+"laminar/B747/button_switch/position[33]"
+],
+"laminar/B747/button_switch/press_outflow_vlv_L": [
+"laminar/B747/button_switch/position[34]"
+],
+"laminar/B747/button_switch/press_outflow_vlv_R": [
+"laminar/B747/button_switch/position[35]"
+],
+"laminar/B747/button_switch/temp_zone_rst": [
+"laminar/B747/button_switch/position[36]"
+],
+"laminar/B747/button_switch/temp_trim_air": [
+"laminar/B747/button_switch/position[37]"
+],
+"laminar/B747/button_switch/temp_recirc_upr": [
+"laminar/B747/button_switch/position[38]"
+],
+"laminar/B747/button_switch/temp_recirc_lwr": [
+"laminar/B747/button_switch/position[39]"
+],
+"laminar/B747/button_switch/temp_aft_cargo_ht": [
+"laminar/B747/button_switch/position[40]"
+],
+"laminar/B747/button_switch/temp_hi_flow": [
+"laminar/B747/button_switch/position[41]"
+],
+"laminar/B747/button_switch/temp_pack_rst": [
+"laminar/B747/button_switch/position[42]"
+],
+"laminar/B747/button_switch/misc_fuel_xfr_1_4": [
+"laminar/B747/button_switch/position[43]"
+],
+"laminar/B747/button_switch/start_ign_cont": [
+"laminar/B747/button_switch/position[44]"
+],
+"laminar/B747/button_switch/start_autostart": [
+"laminar/B747/button_switch/position[45]"
+],
+"laminar/B747/button_switch/fuel_jet_nozzle_vlv_L": [
+"laminar/B747/button_switch/position[46]"
+],
+"laminar/B747/button_switch/fuel_jet_nozzle_vlv_R": [
+"laminar/B747/button_switch/position[47]"
+],
+"laminar/B747/button_switch/fuel_xfeed_vlv_1": [
+"laminar/B747/button_switch/position[48]"
+],
+"laminar/B747/button_switch/fuel_xfeed_vlv_2": [
+"laminar/B747/button_switch/position[49]"
+],
+"laminar/B747/button_switch/fuel_xfeed_vlv_3": [
+"laminar/B747/button_switch/position[50]"
+],
+"laminar/B747/button_switch/fuel_xfeed_vlv_4": [
+"laminar/B747/button_switch/position[51]"
+],
+"laminar/B747/button_switch/fuel_ctr_wing_tnk_pump_L": [
+"laminar/B747/button_switch/position[52]"
+],
+"laminar/B747/button_switch/fuel_ctr_wing_tnk_pump_R": [
+"laminar/B747/button_switch/position[53]"
+],
+"laminar/B747/button_switch/fuel_stab_tnk_pump_L": [
+"laminar/B747/button_switch/position[54]"
+],
+"laminar/B747/button_switch/fuel_stab_tnk_pump_R": [
+"laminar/B747/button_switch/position[55]"
+],
+"laminar/B747/button_switch/fuel_main_pump_fwd_1": [
+"laminar/B747/button_switch/position[56]"
+],
+"laminar/B747/button_switch/fuel_main_pump_fwd_2": [
+"laminar/B747/button_switch/position[57]"
+],
+"laminar/B747/button_switch/fuel_main_pump_fwd_3": [
+"laminar/B747/button_switch/position[58]"
+],
+"laminar/B747/button_switch/fuel_main_pump_fwd_4": [
+"laminar/B747/button_switch/position[59]"
+],
+"laminar/B747/button_switch/fuel_main_pump_aft_1": [
+"laminar/B747/button_switch/position[60]"
+],
+"laminar/B747/button_switch/fuel_main_pump_aft_2": [
+"laminar/B747/button_switch/position[61]"
+],
+"laminar/B747/button_switch/fuel_main_pump_aft_3": [
+"laminar/B747/button_switch/position[62]"
+],
+"laminar/B747/button_switch/fuel_main_pump_aft_4": [
+"laminar/B747/button_switch/position[63]"
+],
+"laminar/B747/button_switch/fuel_overd_pump_fwd_2": [
+"laminar/B747/button_switch/position[64]"
+],
+"laminar/B747/button_switch/fuel_overd_pump_fwd_3": [
+"laminar/B747/button_switch/position[65]"
+],
+"laminar/B747/button_switch/fuel_overd_pump_aft_2": [
+"laminar/B747/button_switch/position[66]"
+],
+"laminar/B747/button_switch/fuel_overd_pump_aft_3": [
+"laminar/B747/button_switch/position[67]"
+],
+"laminar/B747/button_switch/anti_ice_nacelle_1": [
+"laminar/B747/button_switch/position[68]"
+],
+"laminar/B747/button_switch/anti_ice_nacelle_2": [
+"laminar/B747/button_switch/position[69]"
+],
+"laminar/B747/button_switch/anti_ice_nacelle_3": [
+"laminar/B747/button_switch/position[70]"
+],
+"laminar/B747/button_switch/anti_ice_nacelle_4": [
+"laminar/B747/button_switch/position[71]"
+],
+"laminar/B747/button_switch/anti_ice_wing": [
+"laminar/B747/button_switch/position[72]"
+],
+"laminar/B747/button_switch/anti_ice_window_L": [
+"laminar/B747/button_switch/position[73]"
+],
+"laminar/B747/button_switch/anti_ice_window_R": [
+"laminar/B747/button_switch/position[74]"
+],
+"laminar/B747/button_switch/bleed_air_isln_vlv_L": [
+"laminar/B747/button_switch/position[75]"
+],
+"laminar/B747/button_switch/bleed_air_isln_vlv_R": [
+"laminar/B747/button_switch/position[76]"
+],
+"laminar/B747/button_switch/bleed_air_vlv_engine_1": [
+"laminar/B747/button_switch/position[77]"
+],
+"laminar/B747/button_switch/bleed_air_vlv_engine_2": [
+"laminar/B747/button_switch/position[78]"
+],
+"laminar/B747/button_switch/bleed_air_vlv_engine_3": [
+"laminar/B747/button_switch/position[79]"
+],
+"laminar/B747/button_switch/bleed_air_vlv_engine_4": [
+"laminar/B747/button_switch/position[80]"
+],
+"laminar/B747/button_switch/bleed_air_vlv_apu": [
+"laminar/B747/button_switch/position[81]"
+],
+"laminar/B747/button_switch/yaw_damper_upr": [
+"laminar/B747/button_switch/position[82]"
+],
+"laminar/B747/button_switch/yaw_damper_lwr": [
+"laminar/B747/button_switch/position[83]"
+],
+"laminar/B747/button_switch/cargo_fire_arm_fwd": [
+"laminar/B747/button_switch/position[84]"
+],
+"laminar/B747/button_switch/cargo_fire_arm_aft": [
+"laminar/B747/button_switch/position[85]"
+],
+"laminar/B747/button_switch/cargo_fire_disch": [
+"laminar/B747/button_switch/position[86]"
+],
+"laminar/B747/toggle_switch/observer_audio_left": [
+"laminar/B747/toggle_switch/position[14]"
+],
+"laminar/B747/toggle_switch/observer_audio_right": [
+"laminar/B747/toggle_switch/position[14]"
+],
+"laminar/B747/toggle_switch/srvc_interphone": [
+"laminar/B747/toggle_switch/position[15]"
+],
+"laminar/B747/toggle_switch/engine_start1": [
+"laminar/B747/toggle_switch/position[16]"
+],
+"laminar/B747/toggle_switch/engine_start2": [
+"laminar/B747/toggle_switch/position[17]"
+],
+"laminar/B747/toggle_switch/engine_start3": [
+"laminar/B747/toggle_switch/position[18]"
+],
+"laminar/B747/toggle_switch/engine_start4": [
+"laminar/B747/toggle_switch/position[19]"
+],
+"laminar/B747/toggle_switch/engine_start1_off": [
+"laminar/B747/toggle_switch/position[16]"
+],
+"laminar/B747/toggle_switch/engine_start2_off": [
+"laminar/B747/toggle_switch/position[17]"
+],
+"laminar/B747/toggle_switch/engine_start3_off": [
+"laminar/B747/toggle_switch/position[18]"
+],
+"laminar/B747/toggle_switch/engine_start4_off": [
+"laminar/B747/toggle_switch/position[19]"
+],
+"laminar/B747/toggle_switch/windshield_washer_L": [
+"laminar/B747/toggle_switch/position[20]"
+],
+"laminar/B747/toggle_switch/windshield_washer_R": [
+"laminar/B747/toggle_switch/position[21]"
+],
+"laminar/B747/toggle_switch/outflow_valve_open": [
+"laminar/B747/toggle_switch/position[22]"
+],
+"laminar/B747/toggle_switch/outflow_valve_close": [
+"laminar/B747/toggle_switch/position[22]"
+],
+"laminar/B747/toggle_switch/storm_light": [
+"laminar/B747/toggle_switch/position[0]"
+],
+"laminar/B747/toggle_switch/landing_light_OBL": [
+"laminar/B747/toggle_switch/position[1]"
+],
+"laminar/B747/toggle_switch/landing_light_OBR": [
+"laminar/B747/toggle_switch/position[2]"
+],
+"laminar/B747/toggle_switch/landing_light_IBL": [
+"laminar/B747/toggle_switch/position[3]"
+],
+"laminar/B747/toggle_switch/landing_light_IBR": [
+"laminar/B747/toggle_switch/position[4]"
+],
+"laminar/B747/toggle_switch/rwy_tunoff_L": [
+"laminar/B747/toggle_switch/position[5]"
+],
+"laminar/B747/toggle_switch/rwy_tunoff_R": [
+"laminar/B747/toggle_switch/position[6]"
+],
+"laminar/B747/toggle_switch/taxi_light": [
+"laminar/B747/toggle_switch/position[7]"
+],
+"laminar/B747/toggle_switch/beacon_light_up": [
+"laminar/B747/toggle_switch/position[8]"
+],
+"laminar/B747/toggle_switch/beacon_light_down": [
+"laminar/B747/toggle_switch/position[8]"
+],
+"laminar/B747/toggle_switch/nav_light": [
+"laminar/B747/toggle_switch/position[9]"
+],
+"laminar/B747/toggle_switch/strobe_light": [
+"laminar/B747/toggle_switch/position[10]"
+],
+"laminar/B747/toggle_switch/wing_light": [
+"laminar/B747/toggle_switch/position[11]"
+],
+"laminar/B747/toggle_switch/logo_light": [
+"laminar/B747/toggle_switch/position[12]"
+],
+"laminar/B747/toggle_switch/ind_light_up": [
+"laminar/B747/toggle_switch/position[13]"
+],
+"laminar/B747/toggle_switch/ind_light_down": [
+"laminar/B747/toggle_switch/position[13]"
+],
+"laminar/B747/toggle_switch/cabin_lights": [
+"laminar/B747/toggle_switch/position[37]"
+],
+"laminar/B747/button_switch/open_all_doors": [],
+"laminar/B747/button_switch/close_all_doors": [],
+"laminar/B747/toggle_switch/vor_adf_pilot_L_up": [
+"laminar/B747/toggle_switch/position[25]"
+],
+"laminar/B747/toggle_switch/vor_adf_pilot_L_down": [
+"laminar/B747/toggle_switch/position[25]"
+],
+"laminar/B747/toggle_switch/vor_adf_pilot_R_up": [
+"laminar/B747/toggle_switch/position[26]"
+],
+"laminar/B747/toggle_switch/vor_adf_pilot_R_down": [
+"laminar/B747/toggle_switch/position[26]"
+],
+"laminar/B747/toggle_switch/vor_adf_fo_L_up": [
+"laminar/B747/toggle_switch/position[27]"
+],
+"laminar/B747/toggle_switch/vor_adf_fo_L_down": [
+"laminar/B747/toggle_switch/position[27]"
+],
+"laminar/B747/toggle_switch/vor_adf_fo_R_up": [
+"laminar/B747/toggle_switch/position[28]"
+],
+"laminar/B747/toggle_switch/vor_adf_fo_R_down": [
+"laminar/B747/toggle_switch/position[28]"
+],
+"laminar/B747/toggle_switch/flight_dir_L": [
+"laminar/B747/toggle_switch/position[23]"
+],
+"laminar/B747/toggle_switch/flight_dir_R": [
+"laminar/B747/toggle_switch/position[24]"
+],
+"laminar/B747/toggle_switch/autothrottle": [
+"laminar/B747/toggle_switch/position[29]",
+"laminar/B747/autothrottle/armed",
+"laminar/B747/engines/autothrottle_fail",
+"laminar/B747/engines/autothrottle_active"
+],
+"laminar/B747/authrottle_arm": [
+"laminar/B747/toggle_switch/position[29]",
+"laminar/B747/autothrottle/armed",
+"laminar/B747/engines/autothrottle_fail"
+],
+"laminar/B747/authrottle_disarm": [
+"laminar/B747/toggle_switch/position[29]",
+"laminar/B747/autothrottle/armed",
+"laminar/B747/engines/autothrottle_active",
+"laminar/B747/engines/autothrottle_fail"
+],
+"sim/autopilot/autothrottle_arm": [
+"laminar/B747/toggle_switch/position[29]",
+"laminar/B747/autothrottle/armed",
+"laminar/B747/engines/autothrottle_fail"
+],
+"sim/autopilot/autothrottle_off": [],
+"sim/autopilot/autothrottle_toggle": [
+"laminar/B747/toggle_switch/position[29]",
+"laminar/B747/autothrottle/armed",
+"laminar/B747/engines/autothrottle_fail",
+"laminar/B747/engines/autothrottle_active"
+],
+"laminar/B747/toggle_switch/heading_ref": [
+"laminar/B747/toggle_switch/position[30]"
+],
+"laminar/B747/toggle_sun_visor/up_down/capt": [
+"laminar/B747/toggle_switch/position[31]",
+"laminar/B747/misc/sun_visor/left_right/capt"
+],
+"laminar/B747/toggle_sun_visor/up_down/fo": [
+"laminar/B747/toggle_switch/position[32]",
+"laminar/B747/misc/sun_visor/left_right/fo"
+],
+"laminar/B747/window_shade/up_down_front/front_capt": [
+"laminar/B747/toggle_switch/position[33]"
+],
+"laminar/B747/window_shade/up_down_rear/capt": [
+"laminar/B747/toggle_switch/position[34]"
+],
+"laminar/B747/window_shade/up_down_front/front_fo": [
+"laminar/B747/toggle_switch/position[35]"
+],
+"laminar/B747/window_shade/up_down_rear/fo": [
+"laminar/B747/toggle_switch/position[36]"
+],
+"laminar/B747/ai/manip_quick_start": [],
+"sim/systems/avionics_on": [],
+"sim/systems/avionics_off": [
+"sim/cockpit2/Cooling/Packs_EXT",
+"sim/cockpit/electrical/avionics_on",
+"laminar/B747/button_switch/position"
+],
+"sim/flight_controls/rudder_trim_left": [],
+"sim/flight_controls/rudder_trim_right": [],
+"sim/flight_controls/aileron_trim_left": [],
+"sim/flight_controls/aileron_trim_right": [],
+"sim/systems/yaw_damper_on": [],
+"sim/systems/yaw_damper_off": [],
+"sim/flight_controls/speed_brakes_down_one": [
+"laminar/B747/flt_ctrls/speedbrake_lever"
+],
+"sim/flight_controls/speed_brakes_up_one": [
+"laminar/B747/flt_ctrls/speedbrake_lever"
+],
+"sim/flight_controls/speed_brakes_down_all": [
+"laminar/B747/flt_ctrls/speedbrake_lever"
+],
+"sim/flight_controls/speed_brakes_up_all": [
+"laminar/B747/flt_ctrls/speedbrake_lever"
+],
+"sim/flight_controls/speed_brakes_toggle": [
+"laminar/B747/flt_ctrls/speedbrake_lever"
+],
+"laminar/B747/flt_ctrls/flaps/alt_flaps/sel_dial_up": [],
+"laminar/B747/flt_ctrls/flaps/alt_flaps/sel_dial_dn": [
+"laminar/B747/flt_ctrls/alt_flaps/sel_dial_pos"
+],
+"laminar/B747/flt_ctrls/stab_trim_up_capt": [],
+"laminar/B747/flt_ctrls/stab_trim_dn_capt": [],
+"laminar/B747/flt_ctrls/stab_trim_up_fo": [],
+"laminar/B747/flt_ctrls/stab_trim_dn_fo": [],
+"laminar/B747/ai/fltctrls_quick_start": [],
+"laminar/B747/flt_ctrls/parking_brake_on": [
+"laminar/B747/flt_ctrls/parking_brake_ratio"
+],
+"laminar/B747/flt_ctrls/parking_brake_off": [
+"laminar/B747/flt_ctrls/parking_brake_ratio"
+],
+"laminar/B747/flt_ctrls/parking_brake_toggle": [
+"laminar/B747/flt_ctrls/parking_brake_ratio"
+],
+"laminar/B747/ai/warning_quick_start": [],
+"sim/electrical/APU_start": [],
+"sim/electrical/APU_on": [],
+"sim/electrical/APU_off": [],
+"laminar/B747/electrical/connect_power": [],
+"laminar/B747/electrical/standby_power/sel_dial_up": [
+"laminar/B747/electrical/standby_power/sel_dial_pos"
+],
+"laminar/B747/electrical/standby_power/sel_dial_dn": [
+"laminar/B747/electrical/standby_power/sel_dial_pos"
+],
+"laminar/B747/electrical/apu/sel_dial_up": [
+"laminar/B747/electrical/apu/sel_dial_pos"
+],
+"laminar/B747/electrical/apu/sel_dial_dn": [
+"laminar/B747/electrical/apu/sel_dial_pos"
+],
+"laminar/B747/electrical/stby_ignit/sel_dial_up": [
+"laminar/B747/electrical/stby_ignit/sel_dial_pos"
+],
+"laminar/B747/electrical/stby_ignit/sel_dial_dn": [
+"laminar/B747/electrical/stby_ignit/sel_dial_pos"
+],
+"laminar/B747/electrical/auto_ignit/sel_dial_up": [
+"laminar/B747/electrical/auto_ignit/sel_dial_pos"
+],
+"laminar/B747/electrical/auto_ignit/sel_dial_dn": [
+"laminar/B747/electrical/auto_ignit/sel_dial_pos"
+],
+"laminar/B747/ai/elec_quick_start": []
+}
