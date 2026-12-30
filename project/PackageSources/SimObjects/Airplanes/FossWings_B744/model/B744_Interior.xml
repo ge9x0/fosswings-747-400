@@ -1502,7 +1502,7 @@
 		<Component ID="A_toggle_switch_position_0">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_0</ANIM_NAME>
-				<ANIM_CODE>(L:B744_STORM) 100 *</ANIM_CODE>
+				<ANIM_CODE>(L:B744_STORM) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1518,7 +1518,7 @@
 		<Component ID="A_toggle_switch_position_1">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_1</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT LANDING:1, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT LANDING:1, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1526,7 +1526,7 @@
 		<Component ID="A_toggle_switch_position_2">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_2</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT LANDING:2, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT LANDING:2, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1534,7 +1534,7 @@
 		<Component ID="A_toggle_switch_position_3">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_3</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT LANDING:3, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT LANDING:3, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1542,7 +1542,7 @@
 		<Component ID="A_toggle_switch_position_4">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_4</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT LANDING:4, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT LANDING:4, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1550,7 +1550,7 @@
 		<Component ID="A_toggle_switch_position_5">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_5</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT TAXI:2, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT TAXI:2, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1558,7 +1558,7 @@
 		<Component ID="A_toggle_switch_position_6">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_6</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT TAXI:3, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT TAXI:3, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1566,7 +1566,7 @@
 		<Component ID="A_toggle_switch_position_7">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_7</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT TAXI:1, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT TAXI:1, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1574,7 +1574,7 @@
 		<Component ID="A_toggle_switch_position_8">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_8</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ 1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 50 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ -1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 50 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1582,7 +1582,7 @@
 		<Component ID="A_toggle_switch_position_9">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_9</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT NAV, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT NAV, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1590,7 +1590,7 @@
 		<Component ID="A_toggle_switch_position_10">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_10</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT STROBE, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT STROBE, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1598,7 +1598,7 @@
 		<Component ID="A_toggle_switch_position_11">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_11</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT WING, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT WING, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1606,7 +1606,7 @@
 		<Component ID="A_toggle_switch_position_12">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_12</ANIM_NAME>
-				<ANIM_CODE>(A:LIGHT LOGO, Bool) 100 *</ANIM_CODE>
+				<ANIM_CODE>(A:LIGHT LOGO, Bool) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1830,7 +1830,7 @@
 		<Component ID="A_toggle_switch_position_20">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_20</ANIM_NAME>
-				<ANIM_CODE>(L:B744_toggle_switch_position_20) 100 *</ANIM_CODE>
+				<ANIM_CODE>(L:B744_toggle_switch_position_20) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -1838,7 +1838,7 @@
 		<Component ID="A_toggle_switch_position_21">
 			<UseTemplate Name="ASOBO_GT_Anim_Code">
 				<ANIM_NAME>toggle_switch_position_21</ANIM_NAME>
-				<ANIM_CODE>(L:B744_toggle_switch_position_21) 100 *</ANIM_CODE>
+				<ANIM_CODE>(L:B744_toggle_switch_position_21) ! 100 *</ANIM_CODE>
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 				<ANIM_LAG>400</ANIM_LAG>
 			</UseTemplate>
@@ -8250,8 +8250,8 @@
 		</Component>
 		<Component ID="CLK_661" Node="CLK_661">
 			<UseTemplate Name="ASOBO_GT_Interaction_WheelAndContinuousLeft">
-				<CLOCKWISE_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ 1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 1 min d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET)</CLOCKWISE_CODE>
-				<ANTICLOCKWISE_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ 1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 - -1 max d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET)</ANTICLOCKWISE_CODE>
+				<CLOCKWISE_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ -1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 1 min d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET)</CLOCKWISE_CODE>
+				<ANTICLOCKWISE_CODE>(A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ -1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 - -1 max d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET)</ANTICLOCKWISE_CODE>
 				<SWITCH_DIRECTION>Vertical</SWITCH_DIRECTION>
 				<TOOLTIPID>Beacon Lights</TOOLTIPID>
 			</UseTemplate>
@@ -12073,6 +12073,24 @@
 				<ANIM_LENGTH>100</ANIM_LENGTH>
 			</UseTemplate>
 		</Component>
+		<Component ID="KLIK_YOKE_L" Node="KLIK_YOKE_L">
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<LEFT_SINGLE_CODE>(L:B744_YOKE_HIDE) ! (&gt;L:B744_YOKE_HIDE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK)</LEFT_SINGLE_CODE>
+				<TOOLTIPID>Hide / show yoke</TOOLTIPID>
+			</UseTemplate>
+		</Component>
+		<Component ID="KLIK_YOKE_R" Node="KLIK_YOKE_R">
+			<UseTemplate Name="ASOBO_GT_Interaction_LeftSingle_Code">
+				<LEFT_SINGLE_CODE>(L:B744_YOKE_HIDE) ! (&gt;L:B744_YOKE_HIDE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK)</LEFT_SINGLE_CODE>
+				<TOOLTIPID>Hide / show yoke</TOOLTIPID>
+			</UseTemplate>
+		</Component>
+		<Component ID="B744_BARO_SYNC">
+			<UseTemplate Name="ASOBO_GT_Update">
+				<UPDATE_CODE>(L:B744_BSYNC) if{ (L:XMLVAR_Baro1_ForcedToSTD) sp1 (A:KOHLSMAN SETTING MB:1, millibars) 16 * near sp0 l1 (L:XMLVAR_Baro2_ForcedToSTD) != if{ 2 (&gt;K:BAROMETRIC_STD_PRESSURE) } els{ l1 if{ (L:XMLVAR_Baro1_SavedPressure) (&gt;L:XMLVAR_Baro2_SavedPressure) } els{ (A:KOHLSMAN SETTING MB:2, millibars) 16 * near l0 != if{ 2 l0 (&gt;K:2:KOHLSMAN_SET) } } } l1 if{ (L:B744_ISFD_STD) ! if{ 3 16211 (&gt;K:2:KOHLSMAN_SET) 1 (&gt;L:B744_ISFD_STD) } } els{ (L:B744_ISFD_STD) if{ 0 (&gt;L:B744_ISFD_STD) } (A:KOHLSMAN SETTING MB:3, millibars) 16 * near l0 != if{ 3 l0 (&gt;K:2:KOHLSMAN_SET) } } }</UPDATE_CODE>
+				<FREQUENCY>2</FREQUENCY>
+			</UseTemplate>
+		</Component>
 		<Component ID="B744_STATE">
 			<UseTemplate Name="ASOBO_GT_Update">
 				<UPDATE_CODE>(A:ELECTRICAL MAIN BUS VOLTAGE:6, volts) 18 &gt; (&gt;L:B744_PWR) (L:B744_toggle_switch_position_13) 1 == (&gt;L:B744_TEST) 1 (&gt;A:BUS LOOKUP INDEX, Number) (A:BUS CONNECTION ON:2, Bool) (&gt;L:XMLVAR_Bus1ToMain_Connected) 1 (&gt;A:BUS LOOKUP INDEX, Number) (A:BUS CONNECTION ON:3, Bool) (&gt;L:XMLVAR_Bus2ToMain_Connected) 1 (&gt;A:BUS LOOKUP INDEX, Number) (A:BUS CONNECTION ON:4, Bool) (&gt;L:XMLVAR_Bus3ToMain_Connected) 1 (&gt;A:BUS LOOKUP INDEX, Number) (A:BUS CONNECTION ON:5, Bool) (&gt;L:XMLVAR_Bus4ToMain_Connected) (L:XMLVAR_APU_StarterKnob_Pos) 2 == (A:APU PCT RPM, percent) 5 &gt; and if{ 1 (&gt;L:XMLVAR_APU_StarterKnob_Pos) } (L:B744_CHR_RUN_1) 1 == if{ (L:B744_CHR_1) 0.25 + (&gt;L:B744_CHR_1) } (L:B744_CHR_RUN_2) 1 == if{ (L:B744_CHR_2) 0.25 + (&gt;L:B744_CHR_2) }</UPDATE_CODE>
@@ -12465,7 +12483,7 @@
 		</Component>
 		<Component ID="B744_TST_37">
 			<UseTemplate Name="ASOBO_GT_Update">
-				<UPDATE_CODE>(L:B744_TST) 0 != if{ (L:B744_TST) -658 == if{ 0 (&gt;L:B744_TST) 0 (&gt;L:B744_button_switch_position_88) } (L:B744_TST) 659 == if{ 0 (&gt;L:B744_TST) (L:B744_STORM) ! (&gt;L:B744_STORM) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 660 == if{ 0 (&gt;L:B744_TST) 1 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 661 == if{ 0 (&gt;L:B744_TST) 2 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 662 == if{ 0 (&gt;L:B744_TST) 3 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 663 == if{ 0 (&gt;L:B744_TST) 4 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 664 == if{ 0 (&gt;L:B744_TST) 2 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 665 == if{ 0 (&gt;L:B744_TST) 3 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 666 == if{ 0 (&gt;L:B744_TST) 1 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 667 == if{ 0 (&gt;L:B744_TST) (A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ 1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 1 min d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET) } (L:B744_TST) -667 == if{ 0 (&gt;L:B744_TST) (A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ 1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 - -1 max d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET) } (L:B744_TST) 668 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_NAV_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 669 == if{ 0 (&gt;L:B744_TST) (&gt;K:STROBES_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 670 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_WING_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 671 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_LOGO_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 672 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_13) 1 + 1 min (&gt;L:B744_toggle_switch_position_13) } (L:B744_TST) -672 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_13) 1 - -1 max (&gt;L:B744_toggle_switch_position_13) } (L:B744_TST) 673 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_14) 1 + 1 min (&gt;L:B744_toggle_switch_position_14) } (L:B744_TST) -673 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_14) 1 - -1 max (&gt;L:B744_toggle_switch_position_14) } (L:B744_TST) 674 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_15) 1 == if{ 0 } els{ 1 } (&gt;L:B744_toggle_switch_position_15) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 675 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER1) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 676 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER2) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 677 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER4) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 678 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER3) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } }</UPDATE_CODE>
+				<UPDATE_CODE>(L:B744_TST) 0 != if{ (L:B744_TST) -658 == if{ 0 (&gt;L:B744_TST) 0 (&gt;L:B744_button_switch_position_88) } (L:B744_TST) 659 == if{ 0 (&gt;L:B744_TST) (L:B744_STORM) ! (&gt;L:B744_STORM) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 660 == if{ 0 (&gt;L:B744_TST) 1 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 661 == if{ 0 (&gt;L:B744_TST) 2 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 662 == if{ 0 (&gt;L:B744_TST) 3 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 663 == if{ 0 (&gt;L:B744_TST) 4 (&gt;K:LANDING_LIGHTS_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 664 == if{ 0 (&gt;L:B744_TST) 2 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 665 == if{ 0 (&gt;L:B744_TST) 3 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 666 == if{ 0 (&gt;L:B744_TST) 1 (&gt;K:TOGGLE_TAXI_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 667 == if{ 0 (&gt;L:B744_TST) (A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ -1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 + 1 min d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET) } (L:B744_TST) -667 == if{ 0 (&gt;L:B744_TST) (A:LIGHT BEACON, Bool) if{ (L:B744_toggle_switch_position_8) 0 == if{ -1 } els{ (L:B744_toggle_switch_position_8) } } els{ 0 } 1 - -1 max d (&gt;L:B744_toggle_switch_position_8) 0 != (&gt;K:BEACON_LIGHTS_SET) } (L:B744_TST) 668 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_NAV_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 669 == if{ 0 (&gt;L:B744_TST) (&gt;K:STROBES_TOGGLE) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 670 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_WING_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 671 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_LOGO_LIGHTS) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 672 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_13) 1 + 1 min (&gt;L:B744_toggle_switch_position_13) } (L:B744_TST) -672 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_13) 1 - -1 max (&gt;L:B744_toggle_switch_position_13) } (L:B744_TST) 673 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_14) 1 + 1 min (&gt;L:B744_toggle_switch_position_14) } (L:B744_TST) -673 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_14) 1 - -1 max (&gt;L:B744_toggle_switch_position_14) } (L:B744_TST) 674 == if{ 0 (&gt;L:B744_TST) (L:B744_toggle_switch_position_15) 1 == if{ 0 } els{ 1 } (&gt;L:B744_toggle_switch_position_15) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 675 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER1) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 676 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER2) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 677 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER4) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } (L:B744_TST) 678 == if{ 0 (&gt;L:B744_TST) (&gt;K:TOGGLE_STARTER3) (L:B744_CLK) 1 + 1000 % (&gt;L:B744_CLK) } }</UPDATE_CODE>
 				<FREQUENCY>6</FREQUENCY>
 			</UseTemplate>
 		</Component>
