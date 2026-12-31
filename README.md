@@ -17,6 +17,9 @@ You need about 4 GB of free disk space. The avionics use the Working Title 747-8
 
 See what is new in the [changelog](CHANGELOG.md).
 
+## Paint kit
+Make your own livery in Blender, Krita or GIMP with the [747-400 paint kit](https://github.com/ge9x0/fosswings-747-400/releases/tag/paint-kit-v1).
+
 ## Features
 - 747-400 passenger version in KLM, Qantas, Lufthansa, Air France, Japan Airlines and two United liveries, and the 747-400F in Cargolux, UPS, Nippon Cargo and JAL Cargo liveries, with nose and side cargo doors
 - CF6-80C2B1F engine data and N1 limits, with our own flight model
