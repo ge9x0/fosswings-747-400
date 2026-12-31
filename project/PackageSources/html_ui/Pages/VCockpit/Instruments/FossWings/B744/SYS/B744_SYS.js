@@ -176,7 +176,7 @@ function b744Ctl(s, m, dt) {
     if (s.ab < 1 && !s.gnd) cmd("rto", "SET_AUTOBRAKE_CONTROL", 1);
     if (m.ab0 > 1 && s.ab === 1 && s.gnd && s.gs > 5 && s.gs < 200 && m.lnd) out.push(["L:B744_AB_DIS", "number", 1]); m.ab0 = s.ab; if (!s.gnd) { m.lnd = true; m.flu = 1; } else if (s.gs < 5) m.lnd = false; if (s.gnd && s.gs < 5 && m.flu) { m.flu = 0; kabF = 1 - kabF; }
     const i1 = s.ac[0] || s.msb, i2 = s.ac[2] || s.msb, spark = (s.sti === 0 ? i2 : s.sti === 2 ? i1 : s.aig === 0 ? i1 : s.aig === 2 ? i2 : i1 || i2) || !s.gnd || s.n2.some(x => x > 50), ig = !spark ? 0 : s.ign || s.sti === 0 || s.sti === 2 ? 2 : 1;
-    if (m.ign0 !== undefined && m.ign0 !== ig) N4.forEach(n => out.push(["K:TURBINE_IGNITION_SWITCH_SET" + n, "number", ig])); m.ign0 = ig;
+    if (m.ign0 !== undefined && m.ign0 !== ig) N4.forEach(n => { out.push(["K:TURBINE_IGNITION_SWITCH_SET" + n, "number", ig]); m.cd["ig" + n] = 3; }); else N4.forEach((n, i) => { if (s.igs && s.igs[i] !== ig) cmd("ig" + n, "TURBINE_IGNITION_SWITCH_SET" + n, ig); }); m.ign0 = ig;
     N4.forEach((n, i) => { if (s.auto && s.start[i] && s.run[i] && s.n2[i] < 50 && m.tm["as" + n] > 150) cmd("as" + n, "FUELSYSTEM_VALVE_CLOSE", n + 4); });
     const f = s.f || SYFZ; f.pk.concat(!!f.zn).forEach((x, i) => { const k = "ft" + i; m.tm[k] = x ? (m.tm[k] || 0) + dt : 0; if (x && (i < 3 ? s.prst : s.zrst) && m.tm[k] > 20) out.push([i < 3 ? "L:B744_FPK_" + (i + 1) : "L:B744_FZN", "number", 0]); });
     if (s.prst) out.push(["L:B744_button_switch_position_42", "number", 0]); if (s.zrst) out.push(["L:B744_button_switch_position_36", "number", 0]);

@@ -9,31 +9,37 @@ A free Boeing 747-400 for MSFS 2024, in passenger and freighter versions, with a
 ## Download
 Get the aircraft from the [Releases page](https://github.com/ge9x0/fosswings-747-400/releases/latest).
 
-1. Download `fosswings-747-400-v0.1.1.zip`.
+1. Download `fosswings-747-400-v0.1.2.zip`.
 2. Extract the folder `fosswings-aircraft-b744` into your MSFS 2024 `Community` folder.
 3. Restart the simulator and look for **Boeing 747-400**, by FOSS Wings.
 
 You need about 4 GB of free disk space. The avionics use the Working Title 747-8 instruments, so the simulator's own 747-8 must be installed.
 
+See what is new in the [changelog](CHANGELOG.md).
+
 ## Features
-- 747-400 passenger version in KLM, Qantas and two United liveries, and the 747-400F in Cargolux, UPS, Nippon Cargo and JAL Cargo liveries, with nose and side cargo doors
+- 747-400 passenger version in KLM, Qantas, Lufthansa, Air France, Japan Airlines and two United liveries, and the 747-400F in Cargolux, UPS, Nippon Cargo and JAL Cargo liveries, with nose and side cargo doors
 - CF6-80C2B1F engine data and N1 limits, with our own flight model
 - PFD, ND, EICAS and FMC adapted to the -400, with VNAV, LNAV, engine-out and RTA functions
 - Electrical, hydraulic, fuel, bleed air, pressurisation, fire and ignition logic behind the cockpit switches
 - Working audio and radio panels, transponder, clocks and standby flight display
 - EFB tablet: SimBrief import, performance, loading, ground services, doors, checklists, map, failures, and eight aircraft states from cold and dark to ready for takeoff
-- Passenger cabin with 378 seats, 4096 px textures and baked lighting
+- Passenger cabin with 378 seats, 4096 px textures, baked lighting and detailed doors, windows and galleys
 - GSX profiles for both versions
 
 ## Pictures
-Taken in Microsoft Flight Simulator 2024, except the cabin picture, which is a render.
+Taken in Microsoft Flight Simulator 2024, except the cabin, seat and livery pictures, which are renders.
 
 | | |
 | --- | --- |
 | ![Cockpit at night](docs/sim/cockpit.jpg) | ![Overhead panel](docs/sim/overhead.jpg) |
 | ![Cargolux 747-400F, front](docs/sim/cargolux_front.jpg) | ![Cargolux 747-400F, rear](docs/sim/cargolux_rear.jpg) |
 
-![Economy cabin](docs/cabin/1_economy.png)
+![Economy cabin](docs/cabin/economy.jpg)
+
+![Flight deck seats](docs/cabin/cockpit_seats.jpg)
+
+![Lufthansa, Air France and Japan Airlines liveries](docs/cabin/new_liveries.jpg)
 
 ## Known limits
 - Many systems have been tested by script but not yet confirmed in the simulator. Please report what you find.

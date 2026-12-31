@@ -86,6 +86,7 @@ function b744V(i) {
         B744_400.nis = nis;
         proto.Update = function (...args) {
             const x = update.apply(this, args); if (this.iauIndex !== 1 || !this.fms || Date.now() < (this.b744UplNext || 0)) return x; this.b744UplNext = Date.now() + 250;
+            try { const vr = VSpeedUserSettings.getManager(this.bus).getSettings(VSpeedType.Vr).value.get() || 0; if (vr !== this.b744Vr) { this.b744Vr = vr; SimVar.SetSimVarValue("L:B744_VR", "number", vr); } } catch (e) { if (!this.b744VrE) { this.b744VrE = 1; console.error("B744 VR", e); } }
             const k = L("UPL"); if (k > 0) { SimVar.SetSimVarValue("L:B744_UPL", "number", 0); nis(this.fms, this.bus, k).catch(e => { console.error("B744 uplink", e); R(-1); }); } return x;
         };
     });

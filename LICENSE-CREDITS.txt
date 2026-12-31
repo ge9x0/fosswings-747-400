@@ -28,6 +28,11 @@ United "Battleship Grey" N121UA by its original author). Airline names and logos
 their owners. Tablet application: FOSS Wings, original work. SimBrief is contacted only when
 the user presses the import button.
 
+Lufthansa D-ABVY, Air France F-GITD and Japan Airlines JA8919: artwork recreated by FOSS Wings from photo
+references, no parts of other simulator liveries. Lufthansa and Air France logo vectors come from Wikimedia Commons.
+
+Cabin details, door hardware and flight deck seats (version 0.1.2): FOSS Wings, original geometry made in Blender.
+
 Performance data: CF6-80C2B1F N1 limits come from the thrust-management script of
 "747-400 Ultimate Modification" (CC BY-NC-SA 4.0), whose comments give the Boeing FCOM as
 their source. VREF follows Boeing's published 153 kt at 630,000 lb. Takeoff speeds and the
